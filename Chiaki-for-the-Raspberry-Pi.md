@@ -34,7 +34,7 @@ I also had to do this manual extra step, the goal is to make a symbolic link wit
 `sudo ln -s /usr/lib/arm-linux-gnueabihf/libSDL2-2.0.so.0 /usr/lib/arm-linux-gnueabihf/libSDL2.so`
 
 **7. install Qt5.12** - this upgrade over the standard Buster Qt5 is needed for fixing the sound.   
-` wget https://github.com/koendv/qt5-opengl-raspberrypi/releases/download/v5.12.5-1/qt5-opengl-dev_5.12.5_armhf.deb    `
+` wget https://github.com/koendv/qt5-opengl-raspberrypi/releases/download/v5.12.5-1/qt5-opengl-dev_5.12.5_armhf.deb`    
 `sudo apt install ./qt5-opengl-dev_5.12.5_armhf.deb`    
     
 
