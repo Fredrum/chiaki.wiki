@@ -37,15 +37,13 @@ I also had to do this manual extra step, the goal is to make a symbolic link wit
 ` wget https://github.com/koendv/qt5-opengl-raspberrypi/releases/download/v5.12.5-1/qt5-opengl-dev_5.12.5_armhf.deb`    
 `sudo apt install ./qt5-opengl-dev_5.12.5_armhf.deb`    
 
+This is coming from https://github.com/koendv/qt5-opengl-raspberrypi and you can read more there. You shouldn't have to do anything more than listed above though. You can delete or stash away the .deb file when this is done.
+
 **8. build ilclient**    
 `cd /opt/vc/src/hello_pi/libs/ilclient`    
 `make`    
 `cd ~`    
-    
-
-This is coming from https://github.com/koendv/qt5-opengl-raspberrypi and you can read more there. You shouldn't have to do anything more than listed above though. You can delete or stash away the .deb file when this is done.
-
-
+  
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?
 
