@@ -83,7 +83,7 @@ Phew, I think it should now work!?
 
 **F11 is for toggling fullscreen!**    
 
-The windowing system is a bit glitchy atm. I'm hoping to improve that some time. If the PS4 screen is really off from the underlying window please check that you are not running with the black overscan border around you desktop/screen.
+The windowing system is a bit glitchy atm. I'm hoping to improve that some time. If the PS4 screen is really off from the underlying window please check that you are not running with the black overscan border around you desktop/screen. The window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.
 
 If you loose the executable it's found here: _**chiaki/build/gui/chiaki**_.
 I'm running this at 720p60 over Ethernet I haven't actually tested over wifi yet. My RPis wifi seems to have gotten messed up by using Ethernet somehow. Not sure if you'll have that same problem.
