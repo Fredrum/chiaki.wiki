@@ -4,7 +4,7 @@ Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster Desktop 32bi
 
 
 # Installation instructions
-these instructions are designed to work on a fresh Raspbian.    
+these instructions are designed to work on a fresh Raspbian, but of course you don't need a fresh os card.    
 
 **1. Update your System**
 I really recommend using an Ethernet connection for this as there's going to be quite a bit of downloading if your OS install is fresh. It'll also be easier to verify that Chiaki is working ok if you're testing over Ethernet first.  (though maybe read about my wifi problem at the bottom of this page)
