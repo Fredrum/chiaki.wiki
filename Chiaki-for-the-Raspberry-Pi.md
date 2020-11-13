@@ -16,7 +16,7 @@ If you think it looks like it's stuck its probably just taking its time. You can
 
 # Install Dependencies
 
-**2. Install cmake**  
+**2. Install cmake**  (might be installed already with your system update)
 `sudo apt install cmake`
 
 **3. install protobuf**    
