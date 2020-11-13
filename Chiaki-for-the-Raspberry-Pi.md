@@ -89,7 +89,7 @@ If you have a PS4 Pro you should be able to run 1080p resolution but I haven't b
 
 You don't have to change any of the 'Hardware Decode Method' settings as this version overrides that with the hardware decode and render used by the RPi.
 
-I'm playing with a xbox360 controller hooked up over USB but it should work with an PS4 controller just fine. Just make sure that you're not close enough to your PS4 console that your controllers bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
+I'm playing with a xbox360 controller hooked up over USB but it should work with an PS4 controller just fine. Just make sure that you're not close enough to your PS4 console that your controller's bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
 
 If you're having problems and are sure that you have not missed any of the numerous steps, feel free to post in the 'issues' section. There should also be some links to some chat channels which might have more people that can help. Check out the main Git page and you should find those.
 
