@@ -36,6 +36,11 @@ I also had to do this manual extra step, the goal is to make a symbolic link wit
 **7. install Qt5.12** - this upgrade over the standard Buster Qt5 is needed for fixing the sound.   
 ` wget https://github.com/koendv/qt5-opengl-raspberrypi/releases/download/v5.12.5-1/qt5-opengl-dev_5.12.5_armhf.deb`    
 `sudo apt install ./qt5-opengl-dev_5.12.5_armhf.deb`    
+
+**8. build ilclient**    
+`cd /opt/vc/src/hello_pi/libs/ilclient`    
+`make`    
+`cd ~`    
     
 
 This is coming from https://github.com/koendv/qt5-opengl-raspberrypi and you can read more there. You shouldn't have to do anything more than listed above though. You can delete or stash away the .deb file when this is done.
@@ -44,19 +49,20 @@ This is coming from https://github.com/koendv/qt5-opengl-raspberrypi and you can
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?
 
-**8. clone this fork**    
+**9. clone this fork**    
 `git clone https://github.com/Fredrum/chiaki.git`    
 `cd chiaki`    
 `git submodule update --init`    
 
-**9. manually build nanop**   (this might get fixed later)  
+**10. manually build nanop**   (this might get fixed later)  
 `cd third-party/nanopb`    
 `cmake ..`    
 `make`    
 `make install`    
 `cd ../../`    
 
-**10. Build!**    
+
+**11. Build!**    
 `mkdir build`    
 `cd build`    
 `cmake ..`    
