@@ -7,12 +7,12 @@ Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster Desktop 32bi
 designed to work on a fresh Raspbian.    
 
 **1. Update your System**
-I really recommend using an Ethernet connection for this as there's going to be quite a bit of downloading if your OS install is fresh. It'll also be easier to verify that Chiaki is working ok if you're testing over Ethernet first.
+I really recommend using an Ethernet connection for this as there's going to be quite a bit of downloading if your OS install is fresh. It'll also be easier to verify that Chiaki is working ok if you're testing over Ethernet first.  (though maybe read about my wifi problem at the bottom of this page)
 
 `sudo apt update`    
 `sudo apt upgrade`    
     
-If you think it looks like it's stuck its probably just taking its time. You can start a new bash shell, run 'top' and look for an active 'dpkg-deb' process.
+If you think it looks like it's stuck its probably just taking its time. You can start a new bash shell, run 'top' and look for an active 'dpkg' or 'dpkg-deb' process.
 
 # Install Dependencies
 
@@ -76,9 +76,10 @@ Phew, I think it should now work!?
 ## Some additional notes    
 
 **F11 is for toggling fullscreen!**    
+
 The windowing system is a bit glitchy atm. I'm hoping to improve that some time. If the PS4 screen is really off from the underlying window please check that you are not running with the black overscan border around you desktop/screen.
 
-If you loose it the executable is found here: _**chiaki/build/gui/chiaki**_.
+If you loose the executable it's found here: _**chiaki/build/gui/chiaki**_.
 I'm running this at 720p60 over Ethernet I haven't actually tested over wifi yet. My RPis wifi seems to have gotten messed up by using Ethernet somehow. Not sure if you'll have that same problem.
 If you have a PS4 Pro you should be able to run 1080p resolution but I haven't been able to test that so would love to hear from someone if that works?    
 
