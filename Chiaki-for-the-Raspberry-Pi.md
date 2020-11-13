@@ -7,7 +7,7 @@ Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster Desktop 32bi
 these instructions are designed to work on a fresh Raspbian, but of course you don't need a fresh os card.    
 
 **1. Update your System**
-I really recommend using an Ethernet connection for this as there's going to be quite a bit of downloading if your OS install is fresh. It'll also be easier to verify that Chiaki is working ok if you're testing over Ethernet first.  (though maybe read about my wifi problem at the bottom of this page)
+I really recommend using an Ethernet connection for this as there's going to be quite a bit of downloading if your OS install is fresh. It'll also be easier to verify that Chiaki is working ok if you're testing over Ethernet first.
 
 `sudo apt update`    
 `sudo apt upgrade`    
@@ -84,8 +84,7 @@ Phew, I think it should now work!?
 The windowing system is a bit glitchy atm. I'm hoping to improve that some time. If the PS4 screen is really off from the underlying window please check that you are not running with the black overscan border around you desktop/screen. The window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.
 
 If you loose the executable it's found here: _**chiaki/build/gui/chiaki**_.
-I'm running this at 720p60 over Ethernet I haven't actually tested over wifi yet. My RPis wifi seems to have gotten messed up by using Ethernet somehow. Not sure if you'll have that same problem.
-If you have a PS4 Pro you should be able to run 1080p resolution but I haven't been able to test that so would love to hear from someone if that works?    
+I'm running this at 720p60 over Ethernet I haven't actually tested over wifi yet. If you have a PS4 Pro you should be able to run 1080p resolution but I haven't been able to test that so would love to hear from someone if that works?    
 
 You don't have to change any of the 'Hardware Decode Method' settings as this version overrides that with the hardware decode and render used by the RPi.
 
