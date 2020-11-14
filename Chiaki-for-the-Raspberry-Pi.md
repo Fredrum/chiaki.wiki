@@ -49,8 +49,8 @@ This is coming from https://github.com/koendv/qt5-opengl-raspberrypi and you can
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?
 
-**9. clone this fork**    
-`git clone https://github.com/Fredrum/chiaki.git`    
+**9. clone this fork**    - from the 'versioned' branch
+`git clone --single-branch --branch rpi01 git@github.com:Fredrum/chiaki.git chiaki`    
 `cd chiaki`    
 `git submodule update --init`    
 
