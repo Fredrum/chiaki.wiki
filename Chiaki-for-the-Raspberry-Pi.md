@@ -94,4 +94,6 @@ I'm playing with a xbox360 controller hooked up over USB but it should work with
 
 If you're having problems and are sure that you have not missed any of the numerous steps, feel free to post in the 'issues' section. There should also be some links to some chat channels which might have more people that can help. Check out the main Git page and you should find those.
 
+There's a config file with your ID and connection details (so don't share it with anyone) saved as ~/.config/Chiaki/Chiaki.conf.  This file can be saved and just copied back to the same location to avoid having to re-do the ID setup.
+
 Cheers!
