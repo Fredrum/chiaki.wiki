@@ -76,7 +76,7 @@ you might want to **'cd'** first to some folder where you keep software installs
 
 Do [the setup steps](https://github.com/thestr4ng3r/chiaki#usage) needed for the Raspberry to find and communicate with your PS4.
 
-Phew, I think it should now work!?
+Phew, I think it should work now!?
 
 
 ## Some additional notes    
