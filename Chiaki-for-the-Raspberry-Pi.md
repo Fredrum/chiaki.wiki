@@ -5,7 +5,6 @@ Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster Desktop 32bi
 https://youtu.be/9TIIiuy_Hxk
 
 
-
 # Installation instructions
 these instructions are designed to work on a fresh Raspbian, but of course you don't need a fresh os card.    
 
