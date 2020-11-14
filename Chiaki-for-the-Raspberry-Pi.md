@@ -2,8 +2,8 @@
 This is a Fork for getting the excellent PS4 remote play program Chiaki to work on your Raspberry Pi 4.
 Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster Desktop 32bit OS installed. It should work with some older RPi's too I believe.
 
+https://youtu.be/9TIIiuy_Hxk
 
-<iframe width="963" height="542" src="https://www.youtube.com/embed/9TIIiuy_Hxk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 # Installation instructions
