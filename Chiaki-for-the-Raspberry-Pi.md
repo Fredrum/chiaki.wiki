@@ -53,7 +53,7 @@ you might want to **'cd'** first to some folder where you keep software installs
 **9. Build!**    
 `mkdir build`    
 `cd build`    
-`cmake -DCMAKE_PREFIX_PATH=/usr/lib/qt5.12 ..`    (using our Qt512 ver)
+`cmake -DCMAKE_PREFIX_PATH=/usr/lib/qt5.12 ..`    (using our Qt512 ver)    
 `make`    
 
 
