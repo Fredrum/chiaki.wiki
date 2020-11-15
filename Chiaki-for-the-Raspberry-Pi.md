@@ -40,32 +40,20 @@ I also had to do this manual extra step, the goal is to make a symbolic link wit
 `sudo apt install ./qt5-opengl-dev_5.12.5_armhf.deb`    
 
 This is coming from https://github.com/koendv/qt5-opengl-raspberrypi and you can read more there. You shouldn't have to do anything more than listed above though. You can delete or stash away the .deb file when this is done.
-
-**8. build ilclient**    
-`cd /opt/vc/src/hello_pi/libs/ilclient`    
-`make`    
-`cd ~`    
+  
   
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?
 
-**9. clone this fork**    - from the 'versioned' branch    
+**8. clone this fork**    - from the 'versioned' branch    
 `git clone --single-branch --branch rpi01 git@github.com:Fredrum/chiaki.git chiaki`    
 `cd chiaki`    
-`git submodule update --init`    
+`git submodule update --init`       (sometimes takes a while, other times ok)
 
-**10. manually build nanop**   (this might get fixed later)  
-`cd third-party/nanopb`    
-`cmake ..`    
-`make`    
-`make install`    
-`cd ../../`    
-
-
-**11. Build!**    
+**9. Build!**    
 `mkdir build`    
 `cd build`    
-`cmake ..`    
+`cmake -DCMAKE_PREFIX_PATH=/usr/lib/qt5.12 ..`    (using our Qt512 ver)
 `make`    
 
 
