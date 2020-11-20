@@ -68,7 +68,7 @@ The game window will display black if its not active , or 'in focus'. This is du
 
 If you lose the executable it's found here: _**chiaki/build/gui/chiaki**_.
 Iv'e now tested this over WiFi too and it works really well. I have had reports of people saying that 1080p on PS4-Pro works fine too.
-But Iv'e still not got the DS4 pad Bluetooth connection working with low latency. That ends up at roughly 200+ ms. Let me know if you figure that out!?
+But Iv'e still not got the DS4 pad Bluetooth connection working with too high latency. That ends up at roughly 200+ ms. Let me know if you figure that out!?  (usb connected is fine)
 
 In the Audio device pulldown, "default" should equal Alsa. 
 
