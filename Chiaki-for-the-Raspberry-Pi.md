@@ -70,7 +70,7 @@ If you lose the executable it's found here: _**chiaki/build/gui/chiaki**_.
 Iv'e now tested this over WiFi too and it works really well. I have had reports of people saying that 1080p on PS4-Pro works fine too.
 But the DS4 pad _Bluetooth_ connection is currently at too high latency. That ends up at roughly 200+ ms. Let me know if you figure that out!?  (usb connected is fine)
 
-In the Audio device pulldown, "default" should equal Alsa. 
+In the Audio device pulldown, "default" should equal Alsa. Try that first if you're not using PulseAudio or something else.
 
 I'm playing with a xbox360 controller hooked up over USB but it should work with an PS4 controller just fine. Just make sure that you're not close enough to your PS4 console that your controller's bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
 
