@@ -67,7 +67,8 @@ The windowing system is a bit glitchy atm. I'm hoping to improve that some time.
 The game window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.
 
 If you lose the executable it's found here: _**chiaki/build/gui/chiaki**_.
-I'm running this at 720p60 over Ethernet I haven't actually tested over wifi yet. If you have a PS4 Pro you should be able to run 1080p resolution but I haven't been able to test that so would love to hear from someone if that works?   
+Iv'e now tested this over WiFi too and it works really well. I have had reports of people saying that 1080p on PS4-Pro works fine too.
+But Iv'e still not got the DS4 pad Bluetooth connection working with low latency. That ends up at roughly 200+ ms. Let me know if you figure that out!?
 
 In the Audio device pulldown, "default" should equal Alsa. 
 
