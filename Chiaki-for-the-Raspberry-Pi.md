@@ -32,28 +32,20 @@ If you think it looks like it's stuck its probably just taking its time. You can
 
 **6. install SDL2**    
 `sudo apt install libsdl2-dev`    
-I also had to do this manual extra step, the goal is to make a symbolic link with a clean lib name.    
-`sudo ln -s /usr/lib/arm-linux-gnueabihf/libSDL2-2.0.so.0 /usr/lib/arm-linux-gnueabihf/libSDL2.so`
-
-**7. install Qt5.12** - this upgrade over the standard Buster Qt5 is needed for fixing the sound.   
-` wget https://github.com/koendv/qt5-opengl-raspberrypi/releases/download/v5.12.5-1/qt5-opengl-dev_5.12.5_armhf.deb`    
-`sudo apt install ./qt5-opengl-dev_5.12.5_armhf.deb`    
-
-This is coming from https://github.com/koendv/qt5-opengl-raspberrypi and you can read more there. You shouldn't have to do anything more than listed above though. You can delete or stash away the .deb file when this is done.
   
   
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?
 
-**8. clone this fork**    - from the 'versioned' branch    
+**7. clone this fork**    - from the 'versioned' branch    
 `git clone --single-branch --branch rpi01 git@github.com:Fredrum/chiaki.git chiaki`    
 `cd chiaki`    
-`git submodule update --init`       (sometimes takes a while, other times ok)
+`git submodule update --init`       (can be a bit slow)
 
-**9. Build!**    
+**8. Build!**    
 `mkdir build`    
 `cd build`    
-`cmake -DCMAKE_PREFIX_PATH=/usr/lib/qt5.12 ..`        (using our Qt512 ver)    
+`cmake ..`    
 `make`    
 
 
@@ -75,9 +67,9 @@ The windowing system is a bit glitchy atm. I'm hoping to improve that some time.
 The game window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.
 
 If you lose the executable it's found here: _**chiaki/build/gui/chiaki**_.
-I'm running this at 720p60 over Ethernet I haven't actually tested over wifi yet. If you have a PS4 Pro you should be able to run 1080p resolution but I haven't been able to test that so would love to hear from someone if that works?    
+I'm running this at 720p60 over Ethernet I haven't actually tested over wifi yet. If you have a PS4 Pro you should be able to run 1080p resolution but I haven't been able to test that so would love to hear from someone if that works?   
 
-You don't have to change any of the 'Hardware Decode Method' settings as this version overrides that with the hardware decode and render used by the RPi.
+In the Audio device pulldown, "default" should equal Alsa. 
 
 I'm playing with a xbox360 controller hooked up over USB but it should work with an PS4 controller just fine. Just make sure that you're not close enough to your PS4 console that your controller's bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
 
