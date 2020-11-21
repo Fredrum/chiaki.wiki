@@ -36,17 +36,21 @@ If you think it looks like it's stuck its probably just taking its time. You can
 **7. install OpenSSL**    
 `sudo apt install libssl-dev`    
 
-Need to Add Qt5 here   
+**8. install Qt**    
+`sudo apt-get install qt5-default`    
+`sudo apt install qtmultimedia5-dev`    
+`sudo apt install libqt5svg5-dev`    
+   
   
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?
 
-**8. clone this fork**    - from the 'versioned' branch    
+**9. clone this fork**    - from the 'versioned' branch    
 `git clone --single-branch --branch rpi01 https://github.com/Fredrum/chiaki.git chiaki`    
 `cd chiaki`    
 `git submodule update --init`       (can be a bit slow)
 
-**9. Build!**    
+**10. Build!**    
 `mkdir build`    
 `cd build`    
 `cmake ..`    
