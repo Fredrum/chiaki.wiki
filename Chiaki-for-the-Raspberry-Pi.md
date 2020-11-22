@@ -36,12 +36,13 @@ If you think it looks like it's stuck its probably just taking its time. You can
 **7. install OpenSSL**    
 `sudo apt install libssl-dev`    
 
-**8. install Qt**    
-`sudo apt-get install qt5-default`    
-`sudo apt install qtmultimedia5-dev`    
-`sudo apt install libqt5svg5-dev`    
-   
-  
+**8. install Qt5.12** - which is confirmed to work.    
+`wget https://github.com/koendv/qt5-opengl-raspberrypi/releases/download/v5.12.5-1/qt5-opengl-dev_5.12.5_armhf.deb`    
+`sudo apt install ./qt5-opengl-dev_5.12.5_armhf.deb`    
+
+The .deb file can be removed if you wish. Read more about this package here,    
+https://github.com/koendv/qt5-opengl-raspberrypi  
+ 
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?
 
@@ -53,7 +54,7 @@ you might want to **'cd'** first to some folder where you keep software installs
 **10. Build!**    
 `mkdir build`    
 `cd build`    
-`cmake ..`    
+`cmake -DCMAKE_PREFIX_PATH=/usr/lib/qt5.12 ..`    
 `make`    
 
 
