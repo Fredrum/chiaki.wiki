@@ -77,11 +77,11 @@ The game window will display black if its not active , or 'in focus'. This is du
 
 If you lose the executable it's found here: _**chiaki/build/gui/chiaki**_.
 Iv'e now tested this over WiFi too and it works really well. I have had reports of people saying that 1080p on PS4-Pro works fine too.
-But the DS4 pad _Bluetooth_ connection is currently at too high latency. That ends up at roughly 200+ ms. Let me know if you figure that out!?  (usb connected is fine)
 
 In the Audio device pulldown, "default" should equal Alsa. Try that first if you're not using PulseAudio or something else.
 
 I'm playing with a xbox360 controller hooked up over USB but it should work with an PS4 controller just fine. Just make sure that you're not close enough to your PS4 console that your controller's bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
+See [here](https://github.com/Fredrum/chiaki/wiki/Controllers) for a bit more info on controllers!    
 
 If you're having problems and are sure that you have not missed any of the numerous steps, feel free to post in the 'issues' section. There should also be some links to some chat channels which might have more people that can help. Check out the main Git page and you should find those.
 
