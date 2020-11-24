@@ -10,4 +10,23 @@ Be aware that sometimes you'll get a error message from 'bluez' saying that blue
 
 I tried a separate bluetooth driver for the ds4 too, the 'ds4drv', but it was much slower than the default built in functionality so I would not recommend doing that.
 
-I have not tested Bluetooth for the xbox controller.
+I have not tested Bluetooth for the xbox controller.    
+
+### Steps to connect DS4 over Bluetooth
+
+- Turn On Bluetooth through the symbol in the Task Bar at top right of your screen.
+- 'Add Device'
+- Long Press the PS button and a 'Wireless Controller' should show up in the list.
+- Select it and press the 'Pair' button.
+- Hold down (PS)+Share and there might be some blinking and a message saying pairing successful.
+- In the BT menu (top right) go for the 'Wireless Controller -> Connect' menu item.
+- Press and hold the (PS) button for a bit.
+- Ignore the error message and go back and check the menu. It should say 'Connected' with a green dot.
+If not just try the Wireless Controller -> Connect again!
+
+If you keep Bluetooth On on your Pi I believe that the controller should auto connect next time. You might just have to start up the controller with the (PS) button.
+    
+    
+
+
+
