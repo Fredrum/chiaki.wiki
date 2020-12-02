@@ -77,11 +77,11 @@ The windowing system is a bit glitchy atm. I'm hoping to improve that some time.
 The game window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.
 
 If you lose the executable it's found here: _**chiaki/build/gui/chiaki**_.
-Iv'e now tested this over WiFi too and it works really well. I have had reports of people saying that 1080p on PS4-Pro works fine too.
+Iv'e now tested this over WiFi too and it works really well and Iv'e had reports of people saying that 1080p on PS4-Pro works fine too!
 
-In the Audio device pulldown, "default" should equal Alsa. Try that first if you're not using PulseAudio or something else.
+In the Audio device popup menu, "default" should equal Alsa. Try that first if you're not using PulseAudio or something else.
 
-I'm playing with a xbox360 controller hooked up over USB but it should work with an PS4 controller just fine. Just make sure that you're not close enough to your PS4 console that your controller's bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
+Iv'e tested playing with DS4 and XBox One controllers and they both work great! Just make sure that you're not so close to your PS4 console that your controller's bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
 See [here](https://github.com/Fredrum/chiaki/wiki/Controllers) for a bit more info on controllers!    
 
 If you're having problems and are sure that you have not missed any of the numerous steps, feel free to post in the 'issues' section. There should also be some links to some chat channels which might have more people that can help. Check out the main Git page and you should find those.
