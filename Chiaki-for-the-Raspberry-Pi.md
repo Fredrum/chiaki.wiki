@@ -71,7 +71,7 @@ Phew, I think it should work now!?
 ## Some additional notes    
 
 **F11 is for toggling fullscreen!**    
-**Double tap DS4's touch pad to toggle full screen**
+**Double tap DS4's touch pad to toggle full screen**    
 
 The windowing system is a bit glitchy atm. I'm hoping to improve that some time. If the PS4 screen is really off from the underlying window please check that you are not running with the black overscan border around your desktop/screen.    
 The game window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.
