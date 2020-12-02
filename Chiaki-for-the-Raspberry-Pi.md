@@ -73,8 +73,8 @@ Phew, I think it should work now!?
 **F11 is for toggling fullscreen!**    
 **Double tap DS4's touch pad to toggle full screen**    
 
-The windowing system is a bit glitchy atm. I'm hoping to improve that some time. If the PS4 screen is really off from the underlying window please check that you are not running with the black overscan border around your desktop/screen.    
-The game window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.
+The game window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.    
+If your PS4 screen is really off from the underlying window please check that you are not running with the black overscan border around your desktop/screen.    
 
 If you lose the executable it's found here: _**chiaki/build/gui/chiaki**_.
 Iv'e now tested this over WiFi too and it works really well and Iv'e had reports of people saying that 1080p on PS4-Pro works fine too!
