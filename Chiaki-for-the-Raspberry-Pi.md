@@ -1,6 +1,6 @@
 
 This is a Fork for getting the excellent PS4 remote play program Chiaki to work on your Raspberry Pi 4.
-Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster Desktop 32bit OS installed. It should work with some older RPi's too I believe. In fact someone is using it on a RPi Zero, although it skirting the limits on that one. (If you're good at optimizing en/decryption code you could probably help us improve there)
+Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster Desktop 32bit OS installed. It should work with some older RPi's too I believe. In fact someone is using it on a RPi Zero, although it skirting the limits on that one.
 
 https://youtu.be/9TIIiuy_Hxk
 
@@ -36,12 +36,12 @@ If you think it looks like it's stuck its probably just taking its time. You can
 **7. install OpenSSL**    
 `sudo apt install libssl-dev`    
 
-**8. install Qt5.12** - which is confirmed to work.    
-`wget https://github.com/koendv/qt5-opengl-raspberrypi/releases/download/v5.12.5-1/qt5-opengl-dev_5.12.5_armhf.deb`    
-`sudo apt install ./qt5-opengl-dev_5.12.5_armhf.deb`    
+**8. install Qt5**  
+`sudo apt install qt5-default`    
+`sudo apt install qtmultimedia5-dev`    
+`sudo apt install libqt5svg5-dev`    
+`sudo apt install libqt5multimedia5-plugins`    
 
-The .deb file can be removed if you wish. Read more about this package here,    
-https://github.com/koendv/qt5-opengl-raspberrypi  
  
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?
@@ -54,7 +54,7 @@ you might want to **'cd'** first to some folder where you keep software installs
 **10. Build!**    
 `mkdir build`    
 `cd build`    
-`cmake -DCMAKE_PREFIX_PATH=/usr/lib/qt5.12 ..`    
+`cmake ..`    
 `make`    
 
 
