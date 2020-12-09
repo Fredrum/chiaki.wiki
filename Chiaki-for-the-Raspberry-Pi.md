@@ -73,13 +73,13 @@ Phew, I think it should work now!?
 **F11 is for toggling fullscreen, or you can**    
 **Double Tap DS4's touch pad to toggle full screen**    
 
-The game window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.    
+The game stream window will display black if its not active , or 'in focus'. This is due to me having trouble getting the layer ordering to work with the RPis hardware decode+display pipeline.    
 If your PS4 screen is really off from the underlying window please check that you are not running with the black overscan border around your desktop/screen.    
 
 If you lose the executable it's found here: _**chiaki/build/gui/chiaki**_.
 Iv'e now tested this over WiFi too and it works really well and Iv'e had reports of people saying that 1080p on PS4-Pro works fine too!
 
-In the Audio device popup menu, "default" should equal Alsa. Try that first if you're not using PulseAudio or something else.
+In the Audio device popup menu, "default" should equal both Alsa and PulseAudio. I'd recommend to try that first.
 
 Iv'e tested playing with DS4 and XBox One controllers and they both work great! Just make sure that you're not so close to your PS4 console that your controller's bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
 See [here](https://github.com/Fredrum/chiaki/wiki/Controllers) for a bit more info on controllers!    
