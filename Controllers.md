@@ -12,7 +12,12 @@ I tried a separate bluetooth driver for the ds4, the 'ds4drv', but that was much
 
 I have not tested Bluetooth for the xbox controller, but I have tested it wirelessly using the dongle I had. It's one of those that look like a slim cigarette lighter. I had to install this driver to get it to work though, https://github.com/medusalix/xow
 Maybe it's possible to use Bluetooth, I just didn't have the patience.   
-
+    
+One person messaged on youtube to say,    
+"For Xbox controller Bluetooth install this    
+https://github.com/atar-axis/xpadneo    
+Works like a charm"    
+    
 ### Steps to connect DS4 over Bluetooth
 
 - Turn On Bluetooth through the symbol in the Task Bar at top right of your screen.
