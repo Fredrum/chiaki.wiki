@@ -22,7 +22,7 @@ Works like a charm"
 
 - Turn On Bluetooth through the symbol in the Task Bar at top right of your screen.
 - 'Add Device'
-- Long Press the PS+Share buttons and a rapid double flash blinking of the main LED should start. Then do 'Add Device' from the Bluetooth menu and a 'Wireless Controller' should show up in the list.
+- Long Press the PS+Share buttons and a rapid double flash blinking of the main LED should start. 'Wireless Controller' should soon(ish) show up in the list.
 - Select it and press the 'Pair' button.
 - Hold down (PS)+Share and there might be some blinking and a message saying pairing successful.
 - In the BT menu (top right) go for the 'Wireless Controller -> Connect' menu item.
