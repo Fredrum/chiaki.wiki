@@ -9,7 +9,7 @@ with
 
 Everything else is the same.  
   
-To test this you should have your PS4 already logged in then on your raspberry, in the CLI command line do,  
+To test this you should have your Playstation already logged in then on your raspberry, in the CLI command line do,  
   
 `~/path_to/chiaki/build/gui/chiaki --platform eglfs --retropie &`  
   
