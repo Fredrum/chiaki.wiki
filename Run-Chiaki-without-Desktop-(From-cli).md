@@ -9,7 +9,7 @@ with
 
 Everything else is the same.  
   
-To test this you should have your PS4 already logged in then on your raspberry, in the CLI command line do,
+To test this you should have your PS4 already logged in then on your raspberry, in the CLI command line do,  
 `~/path_to/chiaki/build/gui/chiaki --platform eglfs --retropie &`  
   
 This should start it up, automatically select your first Playstation device (in case you have several registered) and start a session.  
