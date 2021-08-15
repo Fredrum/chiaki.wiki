@@ -1,1 +1,6 @@
 Welcome to the chiaki wiki!
+
+
+1. [Build And Installation Instructions](https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi)
+2. [Using Chiaki without Desktop (X11) - rudimentary support. ](https://github.com/Fredrum/chiaki/wiki/Run-Chiaki-without-Desktop-(From-cli))
+3. [Notes on Game Controllers](https://github.com/Fredrum/chiaki/wiki/Controllers)
