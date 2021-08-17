@@ -1,4 +1,6 @@
 
+**EDIT**: Actually there seem to be problems with XBox controllers that I'm trying to figure out.
+
 I have been using DS4 controllers and an XBox controller so they should both work just fine.
 On the XBox controller the [XBox Logo] button maps to the (PS) button, which is handy.
 
