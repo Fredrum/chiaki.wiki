@@ -35,6 +35,41 @@ If not just try the Wireless Controller -> Connect, again!
 If you keep Bluetooth On on your Pi I believe that the controller should auto connect next time. You might just have to start up the controller with the (PS) button.
     
     
+## Creating your own Gamepad Remapping File  
+  
+This functionality was added as problems with XBox controllers started cropping up.
+If the controller you are using should generally work but you're finding that some inputs don't work or behave strangely it might be that the mappings are broken.
 
+I want to find a better solution to this but for now you'll need to generate your own gamepad remapping file. :(
+
+To do that follow these instructions.
+  
+### 1. Download and build 'libsdl' from scratch.  
+`git clone https://github.com/libsdl-org/SDL.git`  
+`cd SDL`  
+`mkdir build; cd build`  
+`./configure`  
+`make`  
+(Don't execute 'install' unless you're sure that's what you want. It's not needed here.)  
+  
+### 2. Build SDL's mapping generator program  
+`cd ../`  
+`cd test`  
+`./configure`  
+`make`  
+  
+### 3. Generate the mappings  
+./controllermap  
+Follow the instructions. Press your keyboard spacebar for non-applicable suggestions.  
+At the end you should get a long string which is the remap info. Paste this into a plain text file and name this whatever you want.  
+  
+### 4. Make Chiaki Load the remappings  
+Just open the Chiaki prefs window and in the upper left area is a new text field for remap files.  
+Enter the Full Path to your new file and close down. When you restart a session if everything is correct your gamepad should behave as expected.  
+
+
+## NOTES:  
+- You can have multiple entries / lines for different controllers in the same file.
+- I was hoping to use the community sourced controller database  https://github.com/gabomdq/SDL_GameControllerDB  but something seems to have changed and it wasn't working.
 
 
