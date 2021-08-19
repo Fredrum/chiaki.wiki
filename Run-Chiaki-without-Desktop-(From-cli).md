@@ -2,13 +2,8 @@
 
 Iv'e added some very rudimentary support for starting Chiaki up from outside of the desktop (X11) environment.  
   
-To get this working you'll need to build my latest version. Use the main build instructions but please replace this line,  
-`git clone --single-branch --branch rpi01 https://github.com/Fredrum/chiaki.git`  
-with  
-`git clone https://github.com/Fredrum/chiaki.git`  
+To get this working you'll need to build the latest version.
 
-Everything else is the same.  
-  
 To test this you should have your Playstation already logged in then on your raspberry, in the CLI command line do,  
   
 `~/path_to/chiaki/build/gui/chiaki --platform eglfs --retropie &`  
