@@ -45,7 +45,6 @@ If you think it looks like it's stuck its probably just taking its time. You can
  
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?  
-(If you want to run Chiaki without Desktop (X11) [see these instructions](https://github.com/Fredrum/chiaki/wiki/Run-Chiaki-without-Desktop-(From-cli)))
 
 **9. clone this fork**    - from the 'versioned' branch    
 `git clone --single-branch --branch rpi01 https://github.com/Fredrum/chiaki.git chiaki`    
@@ -67,6 +66,8 @@ you might want to **'cd'** first to some folder where you keep software installs
 Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the Raspberry to find and communicate with your PS4/PS5.
 
 Phew, I think it should work now!?
+
+(If you want to run Chiaki without Desktop (X11) [see these instructions](https://github.com/Fredrum/chiaki/wiki/Run-Chiaki-without-Desktop-(From-cli)))  
 
 
 ## Some additional notes    
