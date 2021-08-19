@@ -3,8 +3,10 @@
 [Following this should/might make it work](https://github.com/Fredrum/chiaki/wiki/Controllers#creating-your-own-gamepad-remapping-file) 
  
 I have been using DS4 controllers and an XBox controller so they should both work just fine.
-On the XBox controller the [XBox Logo] button maps to the (PS) button, which is handy.
-
+On the XBox controller the [XBox Logo] button maps to the (PS) button, which is handy.  
+  
+make sure that you're not so close to your PS4 console that your controller's bluetooth signals reaches it.   As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.  
+  
 The touchpad on the DS4 seems to be working somewhat, at least in ps4 virtual keyboard but maybe not fully.   
 The Bluetooth functionality works well on the DS4. Just use the standard Raspberry default bluetooth manager that is docked in the top right on the Task Bar.
 This adds a little extra latency over using the controller over USB but not a huge amount.
