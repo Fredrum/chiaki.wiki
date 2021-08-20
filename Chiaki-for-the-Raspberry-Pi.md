@@ -86,7 +86,7 @@ In the Audio device popup menu, "default" should equal both Alsa and PulseAudio.
 Iv'e tested playing with DS4 and XBox One controllers and they both work great! Just make sure that you're not so close to your PS4 console that your controller's bluetooth signals reaches it. As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.   
 See [here](https://github.com/Fredrum/chiaki/wiki/Controllers) for a bit more info on controllers!    
 
-If you're having problems and are sure that you have not missed any of the numerous steps, feel free to post in the 'issues' section. There should also be some links to some chat channels which might have more people that can help. Check out the main Git page and you should find those.
+If you're having problems and are sure that you have not missed any of the numerous steps, feel free to post in the 'issues' section.
 
 There's a config file with your ID and connection details (so don't share it with anyone) saved as ~/.config/Chiaki/Chiaki.conf.  This file can be saved and just copied back to the same location to avoid having to re-do the ID setup.
 
