@@ -50,6 +50,7 @@ I want to find a better solution to this but for now you'll need to generate you
 `git clone https://github.com/Fredrum/controlermap_builds.git` 
    
 then find and run ./controllermap  
+If that works go ahead and jump to (3.) below.  
 
 
 If that doesn't run for you you'll need to build the app yourself. Follow these instructions.  
