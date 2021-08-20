@@ -45,8 +45,10 @@ If the controller you are using should generally work but you're finding that so
 
 I want to find a better solution to this but for now you'll need to generate your own gamepad remapping file. :(
   
-First, I have precompile the needed program on my RPi4B 32Bit Buster so if you are close enough can probably run that. To get it just do,  
-`git clone https://github.com/Fredrum/controlermap_builds.git`  
+**First**, I have precompile the needed program on my RPi4B 32Bit Buster so if you are close enough can probably run that. To get it just do,  
+  
+`git clone https://github.com/Fredrum/controlermap_builds.git` 
+   
 then find and run ./controllermap  
 
 
