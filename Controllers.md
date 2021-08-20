@@ -44,8 +44,13 @@ This functionality was added as problems with XBox controllers started cropping 
 If the controller you are using should generally work but you're finding that some inputs don't work or behave strangely it might be that the mappings are broken.
 
 I want to find a better solution to this but for now you'll need to generate your own gamepad remapping file. :(
+  
+First, I have precompile the needed program on my RPi4B 32Bit Buster so if you are close enough can probably run that. To get it just do,  
+`git clone https://github.com/Fredrum/controlermap_builds.git`  
+then find and run ./controllermap  
 
-To do that follow these instructions.
+
+If that doesn't run for you you'll need to build the app yourself. Follow these instructions.  
   
 ### 1. Download and build 'libsdl' from scratch.  
 `git clone https://github.com/libsdl-org/SDL.git`  
