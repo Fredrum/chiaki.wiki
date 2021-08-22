@@ -48,8 +48,6 @@ and remove. Reboot. Hopefully then your gamepad should behave as usual again. If
   
 This functionality was added as problems with XBox controllers started cropping up when using Retropie images.
 If the controller you are using should generally work but you're finding that some inputs don't work or behave strangely it might be that the mappings are broken.
-
-I want to find a better solution to this but for now you'll need to generate your own gamepad remapping file. :(
   
 **First**, I have precompiled the needed program on my RPi4B 32Bit Buster so if you are close enough can probably run that. To get it just do,  
   
