@@ -40,7 +40,7 @@ If you keep Bluetooth On on your Pi I believe that the controller should auto co
     
 ## Creating your own Gamepad Remapping File  
   
-This functionality was added as problems with XBox controllers started cropping up.
+This functionality was added as problems with XBox controllers started cropping up when using Retropie images.
 If the controller you are using should generally work but you're finding that some inputs don't work or behave strangely it might be that the mappings are broken.
 
 I want to find a better solution to this but for now you'll need to generate your own gamepad remapping file. :(
