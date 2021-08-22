@@ -46,7 +46,7 @@ If you think it looks like it's stuck its probably just taking its time. You can
 # Installing Chiaki
 you might want to **'cd'** first to some folder where you keep software installs?  
 
-**9. clone this fork**    - from the 'release' branch    
+**9. clone this fork**    - from the 'rpi release' branch    
 `git clone --recursive --single-branch --branch rpi01 https://github.com/Fredrum/chiaki.git chiaki`    
 `cd chiaki`    
 
