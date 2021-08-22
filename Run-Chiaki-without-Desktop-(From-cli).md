@@ -8,7 +8,7 @@ To test this you should have your Playstation already logged in then on your ras
   
 `~/path_to/chiaki/build/gui/chiaki --platform eglfs --retropie &`  
   
-This should start it up, automatically select your first Playstation device (in case you have several registered) and start a session.  
+This should start up Chiaki, automatically select your first Playstation device (in case you have several registered) and start a session.  
   
 ### Some known Issues
 
