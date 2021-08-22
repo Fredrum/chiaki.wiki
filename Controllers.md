@@ -1,6 +1,6 @@
 
 **EDIT**: Actually there seem to be problems with XBox controllers that I'm trying to figure out.
-[Following this should/might make it work](https://github.com/Fredrum/chiaki/wiki/Controllers#creating-your-own-gamepad-remapping-file) 
+[Following this should/might make it work](https://github.com/Fredrum/chiaki/wiki/Controllers#creating-your-own-gamepad-remapping-file) This might possibly be a problem only if you're using a Retropie image as I can't reproduce the issues with the official Raspbian OS images.
  
 I have been using DS4 controllers and an XBox controller so they should both work just fine.
 On the XBox controller the [XBox Logo] button maps to the (PS) button, which is handy.  
