@@ -18,6 +18,6 @@ This should start up Chiaki, automatically select your first Playstation device 
 
 * When in chiaki and Playstation session **press R3+Circle to quit**. (sometimes I get a crash and freeze when doing this)
 
-* If you're having gamepad mapping problems and are on a Retropie image then [take a look at this](https://github.com/Fredrum/chiaki/wiki/Controllers#controller-problems-with-retropie).
+* If you're having **gamepad mapping problems** and are on a Retropie image then [take a look at this](https://github.com/Fredrum/chiaki/wiki/Controllers#controller-problems-with-retropie).
 
 * Make sure to set codec to h264 in the chiaki prefs.
