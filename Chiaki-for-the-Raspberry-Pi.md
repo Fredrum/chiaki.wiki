@@ -66,7 +66,7 @@ Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the
 
 Phew, I think it should work now!?
 
-If you want to run Chiaki without Desktop (X11) [see these instructions](https://github.com/Fredrum/chiaki/wiki/Run-Chiaki-without-Desktop-(From-cli))  
+If you want to run Chiaki without Desktop (X11), for example under Retropie [see these instructions](https://github.com/Fredrum/chiaki/wiki/Run-Chiaki-without-Desktop-(From-cli))  
 
 
 ## Some additional notes    
