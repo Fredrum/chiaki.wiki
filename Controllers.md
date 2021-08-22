@@ -1,8 +1,5 @@
 
-**EDIT**: Actually there seem to be problems with XBox controllers that I'm trying to figure out.
-[Following this should/might make it work](https://github.com/Fredrum/chiaki/wiki/Controllers#creating-your-own-gamepad-remapping-file) This might possibly be a problem only if you're using a Retropie image as I can't reproduce the issues with the official Raspbian OS images.
- 
-I have been using DS4 controllers and an XBox controller so they should both work just fine.
+I have been using DS4 controllers and an XBox controller so they should both work just fine. Although you might have some mapping issues if running Chiaki in a Retropie environment. See below for more details.
 On the XBox controller the [XBox Logo] button maps to the (PS) button, which is handy.  
   
 Please make sure that you're not so close to your PS4 console that your controller's bluetooth signals reaches it.   As you'll then be sending the PS4 conflicting signals and you'll get some bad input behaviour.  
@@ -37,6 +34,15 @@ If not just try the Wireless Controller -> Connect, again!
 
 If you keep Bluetooth On on your Pi I believe that the controller should auto connect next time. You might just have to start up the controller with the (PS) button.
     
+
+
+## Controller problems with Retropie  
+I found out that Retropie introduce a custom 'xpad' kernel driver that does things differently from the standard 'xpad' driver. I and another user had weird mapping behaviours with XBox One and Xbox 360 controllers that don't happen with official Raspberry OS images.  
+The fix is to un-install the custom Retropie driver and let the system fall back on its standard version of xpad. To do this go to  
+`Retropie Setup -> Manage Packages -> Manage Driver Packages`  
+and remove. Reboot. Hopefully then your gamepad should behave as usual again. If not see other possible workaround below.  
+
+
     
 ## Creating your own Gamepad Remapping File  
   
