@@ -40,7 +40,9 @@ If you keep Bluetooth On on your Pi I believe that the controller should auto co
 I found out that Retropie introduce a custom 'xpad' kernel driver that does things differently from the standard 'xpad' driver. I and another user had weird mapping behaviours with XBox One and Xbox 360 controllers that don't happen with official Raspberry OS images.  
 The fix is to un-install the custom Retropie driver and let the system fall back on its standard version of xpad. To do this go to  
 `Retropie Setup -> Manage Packages -> Manage Driver Packages`  
-and remove. Reboot. Hopefully then your gamepad should behave as usual again. If not see other possible workaround below.  
+and remove. Reboot. Hopefully then your gamepad should behave as usual again.  
+**NOTE**: If you do this you might break your current Retropie mappings and then you'll need to re-do those!  
+If this does not fix you mappings see other possible workaround below.  
 
 
     
