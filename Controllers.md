@@ -41,7 +41,7 @@ I found out that Retropie introduce a custom 'xpad' kernel driver that does thin
 The fix is to un-install the custom Retropie driver and let the system fall back on its standard version of xpad. To do this go to  
 `Retropie Setup -> Manage Packages -> Manage Driver Packages`  
 and remove. Reboot. Hopefully then your gamepad should behave as usual again.  
-**NOTE**: If you do this you might break your current Retropie mappings and then you'll need to re-do those!  
+**NOTE**: If you do this you might break your current Retropie mappings so if you notice new mapping issues with other emulators then you'll need to re-do the standard Retropie controller mappings!  
 If this does not fix you mappings see other possible workaround below.  
 
 
