@@ -66,7 +66,6 @@ If that doesn't run for you you'll need to build the app yourself. Follow these 
 ### 1. Download and build 'libsdl' from scratch.  
 `git clone https://github.com/libsdl-org/SDL.git`  
 `cd SDL`  
-`mkdir build; cd build`  
 `./configure`  
 `make`  
 (Don't execute 'install' unless you're sure that's what you want. It's not needed here.)  
