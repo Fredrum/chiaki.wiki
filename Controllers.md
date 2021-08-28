@@ -89,6 +89,3 @@ Enter the Full Path to your new file and close down. When you restart a session 
 
 ## NOTES:  
 - You can have multiple entries / lines for different controllers in the same file.
-- I was hoping to use the community sourced controller database  https://github.com/gabomdq/SDL_GameControllerDB  but something seems to have changed and it wasn't working.
-
-
