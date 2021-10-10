@@ -113,12 +113,12 @@ This loads the v4l2 hardware decode drivers.
 You might also need to increase your GPU memory split to 128mb  
 and possibly increase your CMA memory allocation. I don't have reliable advice for this.  
 
-Then you'll finally need to add a new temporary config file,
+Then you'll finally need to add a new temporary config file,  
 `~/.config/Chiaki/rpi_settings.conf`  
-Which needs to have the following two lines:
-(with the actual info taken from your original 'Chiaki.conf')
+Which needs to have the following two lines:  
+(with the actual info taken from your original 'Chiaki.conf')  
 `registkey:627f581f`  
-`rpKey_morning:\xf1`\xf8\a\\\x9cT\x72z\x18\x5\xb5\xbc\x60\xca\x15`  
+`rpKey_morning:\xf1@\xf8\a\\\x9cT\x72z\x18\x5\xb5\xbc\x60\xca\x15`  
   
 
 I'm interested to hear if you are not able to build and make this work on your Raspberries and what Linux distros you're trying so if you're having problems please put a new post under the 'Issues' section.  
