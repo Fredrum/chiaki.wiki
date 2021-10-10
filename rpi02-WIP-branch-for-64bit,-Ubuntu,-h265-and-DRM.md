@@ -35,7 +35,7 @@ Dependencies needed:
 Hopefully these dependencies will be fullfilled once the Raspberry OS rolls over to Bullseye.  
 I just updated my Ubuntu and it seems like the Mesa version is already there. Check that before you build a custom one if your using Ubuntu.  
 
-# ### FFMPEG notes:  
+### FFMPEG notes:  
 
 sudo apt update  
 sudo apt full-upgrade  
