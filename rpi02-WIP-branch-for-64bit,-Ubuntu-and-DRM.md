@@ -6,6 +6,11 @@ A: Need to switch paths based on custom ffmpeg install
 
 ERROR:  
 Begin InitFFmpeg
+Failed to drmOpen vc4: No such file or directory  
+>>> drmprime_out_new: FAIL  
+Failed to open drmprime output  
+  
+Begin InitFFmpeg
 Failed to drmOpen vc4: No such file or directory
 >>> drmprime_out_new: FAIL
 Failed to open drmprime output
