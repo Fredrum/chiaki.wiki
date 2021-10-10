@@ -35,7 +35,7 @@ Dependencies needed:
 Hopefully these dependencies will be fullfilled once the Raspberry OS rolls over to Bullseye.  
 I just updated my Ubuntu and it seems like the Mesa version is already there. Check that before you build a custom one if your using Ubuntu.  
 
-### FFMPEG notes:  
+### FFMPEG Build notes:  
 
 sudo apt update  
 sudo apt full-upgrade  
@@ -86,25 +86,29 @@ sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf
 and just add  
 /usr/lib  
 Basically pointing to where you install the new mesa.  
+(I'm not 100% that worked though)  
   
 sudo ldconfig  
 Reboot  
   
-Then if you run glxinfo -B you should get something like,  
+Then if you run glxinfo -B you should get something like this at the printout bottom,  
+`OpenGL vendor string: Broadcom`  
+`OpenGL renderer string: V3D 4.2`  
+`OpenGL version string: 2.1 Mesa 21.3.0-devel (git-c679dbe09c)`  
 
 
+### Configuring the Raspberry Pi  
 
-
-
-ERROR:  
-Begin InitFFmpeg
-Failed to drmOpen vc4: No such file or directory  
->>> drmprime_out_new: FAIL  
-Failed to open drmprime output  
+You'll need to add some config settings on your raspberry Pi too. These are found in slightly different locations for Raspberry OS and Ubuntu.  
+Under Raspberry OS edit this file:  
+`/boot/config.txt`  
   
-Begin InitFFmpeg
-Failed to drmOpen vc4: No such file or directory
->>> drmprime_out_new: FAIL
-Failed to open drmprime output
+But under Ubuntu you can find the same file here:  
+`/boot/firmware/config.txt`  
+  
+The settings you want to add is as a minimum:
+`dtoverlay=rpivid-v4l2`  
+  
+You might also need to increase your GPU memory split to 128mb  
+and possibly increase your CMA memory allocation. I don't have reliable advice for this.  
 
-TRIED>  sudo apt-get install libgl1-mesa-glx  
