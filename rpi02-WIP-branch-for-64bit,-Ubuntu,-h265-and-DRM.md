@@ -3,7 +3,7 @@
   
 The point of doing this new version is to pick up the latest RPi and other updates for Mesa, FFmpeg and maybe SDL2 to enable the following improvements over the previous rpi01 version of Chiaki:  
 
-* Ability to run on Raspberry running 64bit OS's, such as Ubuntu.
+* Ability to run on Raspberry 64bit OS's, such as Ubuntu.
 * Being able to use the more efficient h265/hevc video codec.
 * Rendering directly to screen from the cli/tty without needing --platform eglfs.
 
