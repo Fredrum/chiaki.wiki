@@ -14,3 +14,5 @@ Begin InitFFmpeg
 Failed to drmOpen vc4: No such file or directory
 >>> drmprime_out_new: FAIL
 Failed to open drmprime output
+
+TRIED>  sudo apt-get install libgl1-mesa-glx  
