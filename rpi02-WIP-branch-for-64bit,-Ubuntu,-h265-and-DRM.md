@@ -7,7 +7,7 @@ The point of doing this new version is to pick up the latest RPi and other updat
 * Being able to use the more efficient h265/hevc video codec.
 * Rendering directly to screen from the cli/tty without needing --platform eglfs.
 
-The current (rpi01 version) hardware decode and display is using mmal/ilclient which is an old API that doesn't work on 64bit OS's and also is not maintained and so it never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering, has been established as a new default and support for that has also improved.  
+The current (rpi01 version) hardware decode and display is using mmal/ilclient which is an old API that doesn't work on 64bit OS's and also is not maintained and so it never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering when not under X11, has been established as a new default and support for that has also improved.  
   
 I have tested current rpi02 branch version on Ubuntu 21.04 64bit and Raspberry OS 32bit.  
 It is early days for me on this and it has the **following limitations**:  
@@ -27,7 +27,7 @@ Maybe Features:
 
 Dependencies needed:
 - Mesa 21.3.0 as minimum. (I haven't tested any lower. the drm path is dependent on recent Mesa)  
-- Custom ffmpeg from https://github.com/jc-kynesim/rpi-ffmpeg,  branch named test/4.3.2/rpi_main.  
+- Custom ffmpeg from https://github.com/jc-kynesim/rpi-ffmpeg,  branch named "test/4.3.2/rpi_main".  
   
   
 
@@ -46,18 +46,51 @@ sudo apt install libudev-dev
 sudo apt install libglfw3-dev libgles2-mesa-dev  
 sudo apt install libsdl2-dev  
   
-pi-util/conf_native.sh --noshared  
+pi-util/conf_native.sh --noshared
+
 NOTE should change the --prefix path to somethings like /usr, also try w/o noshared  
 (**look for out device vout_drm and vout_egl**)  
 cd out/armv7-buster-static-rel  (or other on aarch64/Ubuntu)  
-make  
+make -j3  
   
 In the main chiaki/CMakeLists.txt near the top there's a place to set the path to your own ffmpeg build:  
 `#temp`  
 `set(RPI_FFMPEG_PATH "/home/ubuntu/dev/rpi-ffmpeg/out/arm64-hirsute-shared-rel/")`  
   
+### MESA Build Notes:
 
+sudo pip3 install mako  
+sudo apt install bison byacc flex  
+sudo apt install libxcb-glx0-dev libxcb-shm0-dev libxcb-dri2-0-dev libxcb-present-dev  
+sudo apt install libxshmfence-dev  
 
+git clone https://github.com/mesa3d/mesa.git  
+cd mesa  
+
+meson --prefix /usr --libdir lib -Dplatforms=x11 -Dvulkan-drivers=broadcom -Ddri-drivers= -Dgallium-drivers=v3d,kmsro,vc4 -Dbuildtype=release build  
+  
+sudo ninja -C build -j3  
+sudo ninja -C build install  
+  
+sudo apt install mesa-utils (for glxinfo)  
+glxinfo -B  
+
+The main hurdle was to figure out why the install doesn't trump the distro included old mesa. Also I'm wondering why that seems to be installed in two locations on Rasberry OS,  
+/lib/arm-linux-gnueabihf  
+/usr/lib/arm-linux-gnueabihf  
+
+The one you build will get installed in the location pointed to by '--prefix /usr' seen above.  
+
+Then what I did was,  
+sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf  
+and just add  
+/usr/lib  
+Basically pointing to where you install the new mesa.  
+  
+sudo ldconfig  
+Reboot  
+  
+Then if you run glxinfo -B you should get something like,  
 
 
 
