@@ -1,0 +1,76 @@
+### NEW AND ENTIRELY IN PROGRESS CHIAKI VERSION for the Raspberry Pi - RPI02  
+(and I'm working very slowly)  
+  
+The point of doing this new version is to pick up the latest RPi and other updates for Mesa, FFmpeg and maybe SDL2 to enable the following improvements over the previous rpi01 version of Chiaki:  
+
+* Ability to run on Raspberry running 64bit OS's, such as Ubuntu.
+* Being able to use the more efficient h265/hevc video codec.
+* Rendering directly to screen from the cli/tty without needing --platform eglfs.
+
+The current (rpi01 version) hardware decode and display is using mmal/ilclient which is an old API that doesn't work on 64bit OS's and also is not maintained and so it never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering, has been established as a new default and support for that has also improved.  
+  
+I have tested current rpi02 branch version on Ubuntu 21.04 64bit and Raspberry OS 32bit.  
+It is early days for me on this and it has the **following limitations**:  
+
+**Only DRM rendering. Ie only from the tty/cli. Doesn't work on the Desktop.**  
+**No GUI so no selectable settings. PS4 + H264 is currently hardcoded in.**  
+  
+Planned features:     
+* Both h264 and h265 codecs. (HDR h265 will not work until the RPi engineers figure that one out)  
+* Some standard setting choices in a GUI.  
+* Support for MMAL/Ilclient decoder on the 32bit OS's.  
+  
+Maybe Features:  
+* Some kind of v4l2+OpenGL decode and Display on the Desktop. This might be a tad laggy.  
+* Investigate if Wayland can do DRM rendering on the Desktop.  
+
+
+Dependencies needed:
+- Mesa 21.3.0 as minimum. (I haven't tested any lower. the drm path is dependent on recent Mesa)  
+- Custom ffmpeg from https://github.com/jc-kynesim/rpi-ffmpeg,  branch named test/4.3.2/rpi_main.  
+  
+  
+
+## Some BUILD Hints:
+Hopefully these dependencies will be fullfilled once the Raspberry OS rolls over to Bullseye.  
+I just updated my Ubuntu and it seems like the Mesa version is already there. Check that before you build a custom one if your using Ubuntu.  
+
+# ### FFMPEG notes:  
+
+sudo apt update  
+sudo apt full-upgrade  
+  
+sudo apt install cmake  (sudo apt install build-essential)  
+sudo apt install meson libepoxy-dev libxcb-dri3-dev libxcb1-dev libx11-dev libx11-xcb-dev libdrm-dev  
+sudo apt install libudev-dev  
+sudo apt install libglfw3-dev libgles2-mesa-dev  
+sudo apt install libsdl2-dev  
+  
+pi-util/conf_native.sh --noshared   NOTE should change the --prefix path to somethings like /usr, also try w/o noshared  
+(look for out device vout_egl)  
+cd out/armv7-buster-static-rel  (or other on aarch64/Ubuntu)  
+make  
+  
+In the main chiaki/CMakeLists.txt near the top there's a place to set the path to your own ffmpeg build:  
+`#temp`  
+`set(RPI_FFMPEG_PATH "/home/ubuntu/dev/rpi-ffmpeg/out/arm64-hirsute-shared-rel/")`  
+  
+
+
+
+
+
+
+
+ERROR:  
+Begin InitFFmpeg
+Failed to drmOpen vc4: No such file or directory  
+>>> drmprime_out_new: FAIL  
+Failed to open drmprime output  
+  
+Begin InitFFmpeg
+Failed to drmOpen vc4: No such file or directory
+>>> drmprime_out_new: FAIL
+Failed to open drmprime output
+
+TRIED>  sudo apt-get install libgl1-mesa-glx  
