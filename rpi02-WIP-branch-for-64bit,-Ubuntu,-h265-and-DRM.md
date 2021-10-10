@@ -7,7 +7,7 @@ The point of doing this new version is to pick up the latest RPi and other updat
 * Being able to use the more efficient h265/hevc video codec.
 * Rendering directly to screen from the cli/tty without needing --platform eglfs.
 
-The current (rpi01 version) hardware decode and display is using mmal/ilclient which is an old API that doesn't work on 64bit OS's and also is not maintained and so it never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering when not under X11, has been established as a new default and support for that has also improved.  
+The current (rpi01 version) hardware decode and display is using mmal/ilclient which is an old API that doesn't work on 64bit OS's and also is not maintained and therefore never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering when not under X11, has been established as a new standard and support for that has also improved.  
   
 I have tested current rpi02 branch version on Ubuntu 21.04 64bit and Raspberry OS 32bit.  
 It is early days for me on this and it has the **following limitations**:  
