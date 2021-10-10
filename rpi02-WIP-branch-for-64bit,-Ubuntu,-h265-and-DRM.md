@@ -14,6 +14,7 @@ It is early days for me on this and it has the **following limitations**:
 
 **Only DRM rendering. Ie only from the tty/cli. Doesn't work on the Desktop.**  
 **No GUI so no selectable settings. PS4 + H264 is currently hardcoded in.**  
+**CPU use is higher now with v4l2+ffmpeg so might not work on RPi Zero for example**
   
 Planned features:     
 * Both h264 and h265 codecs. (HDR h265 will not work until the RPi engineers figure that one out)  
