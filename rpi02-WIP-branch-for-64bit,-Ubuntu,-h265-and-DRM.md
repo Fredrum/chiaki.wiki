@@ -117,7 +117,7 @@ Then you'll finally need to add a new temporary config file,
 `~/.config/Chiaki/rpi_settings.conf`  
 Which needs to have the following two lines:  
 (with the actual info taken from your original 'Chiaki.conf')  
-`registkey:627f581f`  
+`registkey:427f381f`  
 `rpKey_morning:\xf1@\xf8\a\\\x9cT\x72z\x18\x5\xb5\xbc\x60\xca\x15`  
   
 
