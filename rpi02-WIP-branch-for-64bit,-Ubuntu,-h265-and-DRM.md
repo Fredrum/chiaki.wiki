@@ -88,8 +88,8 @@ and just add
 /usr/lib  
 Basically pointing to where you install the new mesa.  
 I actually doubled up and also added '/usr/lib' to
-/etc/ld.so.conf
-(I'm not 100% that worked though)  
+/etc/ld.so.conf  
+(I'm not 100% these worked though)  
   
 sudo ldconfig  
 Reboot  
