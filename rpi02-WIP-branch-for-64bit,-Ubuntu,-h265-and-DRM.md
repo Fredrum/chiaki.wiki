@@ -68,7 +68,7 @@ sudo apt install libxshmfence-dev
 git clone https://github.com/mesa3d/mesa.git  
 cd mesa  
 
-meson --prefix /usr --libdir lib -Dplatforms=x11 -Dvulkan-drivers=broadcom -Ddri-drivers= -Dgallium-drivers=v3d,kmsro,vc4 -Dbuildtype=release build  
+meson --prefix /usr --libdir lib -Dplatforms=x11 -Dvulkan-drivers=broadcom -Ddri-drivers= -Dgallium-drivers=v3d,kmsro,vc4,zink -Dbuildtype=release build  
   
 sudo ninja -C build -j3  
 sudo ninja -C build install  
@@ -87,6 +87,8 @@ sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf
 and just add  
 /usr/lib  
 Basically pointing to where you install the new mesa.  
+I actually doubled up and also added '/usr/lib' to
+/etc/ld.so.conf
 (I'm not 100% that worked though)  
   
 sudo ldconfig  
