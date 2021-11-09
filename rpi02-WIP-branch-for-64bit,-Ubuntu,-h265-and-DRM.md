@@ -33,6 +33,21 @@ Dependencies needed:
   
 
 ## Some BUILD Hints:
+
+For Raspberry Pi Zero 2 - Bullseye  
+Found SDL2: /usr/lib/arm-linux-gnueabihf/cmake/SDL2/sdl2-config.cmake (found version "2.0.14")  
+Could NOT find FFMPEG (missing: avformat) (found version "56.51.100")  
+Need:  sudo apt install libavformat-dev  
+And:   sudo apt install libswscale-dev  
+Also:  sudo apt install libdrm-dev  
+Get:   nanogui-sdl - add to include paths:  /home/pi/dev/nanogui-sdl/  
+and Move that 'Cursor' stuct in common.h  
+Need to commit my edited drm_vout  
+
+
+
+
+
 Hopefully these dependencies will be fullfilled once the Raspberry OS rolls over to Bullseye.  
 I just updated my Ubuntu and it seems like the Mesa version is already there. Check that before you build a custom one if you're using Ubuntu.  
 
