@@ -43,7 +43,8 @@ Also:  sudo apt install libdrm-dev
 Get:   nanogui-sdl - add to include paths:  /home/pi/dev/nanogui-sdl/  
 and Move that 'Cursor' stuct in common.h  
 Need to commit my edited drm_vout  
-apt install libsdl2-image-dev  
+apt install libsdl2-image-dev libsdl2-ttf-dev  
+add the cmake find files for sdl2 ttf and image  
 
 
 
