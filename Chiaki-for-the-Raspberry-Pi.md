@@ -8,7 +8,7 @@ https://youtu.be/9TIIiuy_Hxk
 # Installation instructions
 these instructions are designed to work on a fresh Raspbian, but of course you don't need a fresh os card.    
 
-**NEW**  
+**NEW!**  
 If you have a recent Raspi OS install which might be the one called 'Bullseye' there's additional steps you'll need to follow. So if you do the following in a terminal,  
 `uname -r`  
 and get a version number like this  **5.10.63-v7l+ ** or higher then you're likely on Bullseye. If that's the case please look out for and follow those extra steps!  
