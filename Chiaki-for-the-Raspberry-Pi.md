@@ -44,7 +44,7 @@ If you think it looks like it's stuck its probably just taking its time. You can
 `sudo apt install libssl-dev`    
 
 **8. install Qt5**  
-`sudo apt install qt5-default`    
+`sudo apt install qt5-default`  (not for Bullseye users)    
 `sudo apt install qtmultimedia5-dev`    
 `sudo apt install libqt5svg5-dev`    
 `sudo apt install libqt5multimedia5-plugins`   
