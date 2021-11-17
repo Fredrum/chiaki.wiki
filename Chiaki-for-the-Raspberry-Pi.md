@@ -1,12 +1,19 @@
 
 This is a Fork for getting the excellent PS4 and PS5 remote play program Chiaki to work on your Raspberry Pi 4.
-Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster Desktop 32bit OS installed. It should work with some older RPi's too I believe. In fact someone is using it on a RPi Zero, although it skirting the limits on that one.
+Iv'e been working and testing on Raspberry Pi4 with Raspbian Buster and Bullseye  Desktop 32bit OS installed. It should work with some older RPi's too I believe. In fact someone is using it on a RPi Zero, although it skirting the limits on that one.
 
 https://youtu.be/9TIIiuy_Hxk
 
 
 # Installation instructions
 these instructions are designed to work on a fresh Raspbian, but of course you don't need a fresh os card.    
+
+**NEW**  
+If you have a recent Raspi OS install which might be the one called 'Bullseye' there's additional steps you'll need to follow. So if you do the following in a terminal,  
+`uname -r`  
+and get a version number like this  **5.10.63-v7l+ ** or higher then you're likely on Bullseye. If that's the case please look out for and follow those extra steps!  
+
+
 
 **1. Update your System**
 I really recommend using an Ethernet connection for this as there's going to be quite a bit of downloading if your OS install is fresh. It'll also be easier to verify that Chiaki is working ok if you're testing over Ethernet first.
@@ -40,7 +47,26 @@ If you think it looks like it's stuck its probably just taking its time. You can
 `sudo apt install qt5-default`    
 `sudo apt install qtmultimedia5-dev`    
 `sudo apt install libqt5svg5-dev`    
-`sudo apt install libqt5multimedia5-plugins`    
+`sudo apt install libqt5multimedia5-plugins`   
+
+
+***
+
+**For _BULLSEYE_ users only**, you'll need to install the legacy graphics/display libraries,  
+`git clone https://github.com/raspberrypi/userland`  
+`cd userland`  
+`./buildme`  
+  
+then in a text editor, as super user, make this change to revert to the legacy display stack,  
+` sudo geany /boot/config.txt`  
+and change  
+`dtoverlay=vc4-kms-v3d`  
+to  
+`dtoverlay=vc4-fkms-v3d`  
+
+You'll now need to reboot. Then continue.  
+I'm working on a new new Raspberry Pi version of Chiaki that will not need these fixes.  
+***
 
  
 # Installing Chiaki
