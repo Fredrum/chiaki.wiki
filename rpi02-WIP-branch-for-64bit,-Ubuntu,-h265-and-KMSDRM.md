@@ -4,7 +4,7 @@
 The point of doing this new version is to pick up the latest RPi and other updates for Mesa, FFmpeg and maybe SDL2 to enable the following improvements over the previous rpi01 version of Chiaki:  
 
 * Both h264 and h265 codecs. (HDR with h265 will not work until the RPi engineers figure that one out)  
-* Some standard setting choices in a GUI.  
+* Some standard setting choices in a gamepad navigable GUI.  
 * Some kind of v4l2+OpenGL decode and Display on the Desktop.  
 * KMSDRM rendering in the CLI screen.  (No X11)  
 
