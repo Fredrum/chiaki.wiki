@@ -20,6 +20,9 @@ Dependencies:
 - Mesa 21.3.0 as minimum. (I haven't tested any lower. the drm path is dependent on recent Mesa)  
 - Recent ffmpeg.  
 - SDL2 2.0.17  
+- libevdev-dev, libevdev, libudev
+
+
   
   
 
