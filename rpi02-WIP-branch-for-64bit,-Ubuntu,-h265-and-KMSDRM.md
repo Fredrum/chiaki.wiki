@@ -12,6 +12,7 @@ The point of doing this new version is to pick up the latest RPi and other updat
 The current (rpi01 version) hardware decode and display is using mmal/ilclient which is an old API that doesn't work on 64bit OS's and also is not maintained and therefore never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering when not under X11, has been established as a new standard and support for that has also improved.  
     
 Dependencies:
+- c/c++ compiler with c++17, cmake
 - Mesa 21.3.0 as minimum. (I haven't tested any lower. the drm path is dependent on recent Mesa)  
 - Recent ffmpeg.  
 - SDL2 2.0.17  
