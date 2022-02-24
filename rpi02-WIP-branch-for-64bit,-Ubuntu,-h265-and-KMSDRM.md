@@ -4,8 +4,8 @@ The point of doing this new version is to pick up the latest RPi and other updat
 
 * Works with both h264 and h265 codecs. (HDR with h265 will not work until the RPi engineers figure that one out)  
 * Gamepad navigable GUI with some basic settings.  
-* OpenGL Display on the Desktop.  
-* Renders on the CLI/tty screen using KMSDRM.  (Ie without X11)  
+* OpenGL display on the Desktop.  
+* Displays on the CLI/tty screen using KMSDRM.  (Ie without X11)  
 * Can build on RPiOS, Ubuntu, 32bit and 64bit.  
 * (Still works with both PS4 & PS5 same as before)  
 
