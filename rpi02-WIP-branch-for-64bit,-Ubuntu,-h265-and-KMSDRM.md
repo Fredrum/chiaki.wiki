@@ -4,7 +4,7 @@ The point of doing this new version is to pick up the latest RPi and other updat
 
 * Works with both h264 and h265 codecs. (HDR with h265 will not work until the RPi engineers figure that one out)  
 * Gamepad navigable GUI with some basic settings.  
-* Displays on the CLI/tty screen using KMSDRM.  (Ie without X11)  
+* Displays on the tty/CLI screen using KMSDRM.  (Ie without X11)  
 * OpenGL display on the Desktop.  
 * Can build on Arm 32bit and 64bit ,RPiOS and Ubuntu.  
 * (Still works with both PS4 & PS5 same as before)  
@@ -20,7 +20,7 @@ Dependencies, tested versions:
 
 
 Missing/ToDo's on this new version:  
-- Adjusting for non 16:9 screens when in CLI.  
+- Adjusting for non 16:9 screens when in tty/CLI.  
 - Add Rumble back.  
 - Add back imu Motion Input from PS controllers.  
 - Per architecture build specifics.  
