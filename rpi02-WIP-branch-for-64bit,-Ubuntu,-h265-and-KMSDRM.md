@@ -6,7 +6,7 @@ The point of doing this new version is to pick up the latest RPi and other updat
 * Gamepad navigable GUI with some basic settings.  
 * Displays on the CLI/tty screen using KMSDRM.  (Ie without X11)  
 * OpenGL display on the Desktop.  
-* Can build on RPiOS, Ubuntu, 32bit and 64bit.  
+* Can build on RPiOS, Ubuntu, Arm 32bit and 64bit.  
 * (Still works with both PS4 & PS5 same as before)  
 
 The previous (rpi01 version) hardware decode and display is using mmal/ilclient which is an old API that doesn't work fully on 64bit OS's and also is not maintained and therefore never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering when not under X11, has been established as a new standard and support for that has improved.  
