@@ -1,5 +1,7 @@
 This is to try and make the choice easy and straight forward for you if it's the first time you use these Rapsberry specific Chiaki versions. Bear in mind you can read more on the individual Wiki pages and even try them both to see what's best for you.  
-But in the simplest possible terms:  
+I'm only actively working on and updating the rpi02 branch version.  
+  
+In the simplest possible terms:  
 
 ## Use RPI01 if:
 - You absolutely need the lowest possible input latency.  (I think rpi02 is ~12-16ms higher)  
