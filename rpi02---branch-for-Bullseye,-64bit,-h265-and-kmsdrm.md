@@ -15,7 +15,7 @@ The previous (rpi01 version) hardware decode and display is using mmal/ilclient 
 ### This RPI02 branch version is primarily meant to be run from the tty/cli.   
 It works on the Desktop too but doesn't run as smooth then.  
     
-Main Dependencies, tested versions:
+Main system Dependencies, tested versions:
 - Mesa 21.3.0 as minimum.   (the kmsdrm display is dependent on recent Mesa)  
 - Recent FFmpeg      (the one included in RpiOS Bullseye is ok)  
 - SDL2 2.0.17     (2.0.18 is a safer minimum)  
