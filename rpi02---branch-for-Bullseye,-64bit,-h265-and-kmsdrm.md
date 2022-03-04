@@ -4,7 +4,7 @@ The point of doing this new version is to pick up the latest RPi and other updat
 
 * Works with both h264 and h265 codecs. (HDR with h265 will not work until the RPi engineers figure that one out)  
 * Gamepad navigable GUI with some basic settings.  
-* Displays on the tty/CLI screen using KMSDRM.  (Ie without X11)  
+* Displays on the tty/cli screen using kmsdrm.  (Ie without X11)  
 * OpenGL display on the Desktop.  
 * Can build on Arm 32bit and 64bit ,RPiOS and Ubuntu.  
 * Does not use the legacy RPiOS display stack.
