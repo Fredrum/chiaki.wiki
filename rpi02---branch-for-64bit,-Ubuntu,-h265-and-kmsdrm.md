@@ -15,12 +15,11 @@ Dependencies, tested versions:
 - c/c++ compiler with c++17, cmake
 - Mesa 21.3.0 as minimum. (the kmsdrm display is dependent on recent Mesa)  
 - Recent ffmpeg  
-- SDL2 2.0.17  
+- SDL2 2.0.17  (2.0.18 is a safer minimum)  
 - libevdev, libudev  
 
 
-Missing/ToDo's on this new version:  
-- Adjusting for non 16:9 screens when in tty/CLI.  
+Missing/ToDo's on this new version:    
 - Add Rumble back.  
 - Add back imu Motion Input from PS controllers.  
 - Per architecture build specifics.  
