@@ -22,6 +22,12 @@ Dependencies, tested versions:
 - SDL2 2.0.17     (2.0.18 is a safer minimum)  
 - libevdev, libudev  
 
+## Install Instructions  
+Soon.  
+
+
+
+***
 
 Missing/ToDo's on this new version:    
 - Add Rumble back.  
