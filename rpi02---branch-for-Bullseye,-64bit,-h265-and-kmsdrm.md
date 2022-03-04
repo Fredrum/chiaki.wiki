@@ -12,7 +12,7 @@ The point of doing this new version is to pick up the latest RPi and other updat
 
 The previous (rpi01 version) hardware decode and display is using mmal/ilclient which is an old API that doesn't work fully on 64bit OS's and also is not maintained and therefore never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering when not under X11, has been established as a new standard and support for that has improved.  
   
-**This RPI02 branch version is primarily meant to be run from the tty/cli.**  
+###This RPI02 branch version is primarily meant to be run from the tty/cli.###   
 It works on the Desktop too but doesn't run as smooth then.  
     
 Dependencies, tested versions:
