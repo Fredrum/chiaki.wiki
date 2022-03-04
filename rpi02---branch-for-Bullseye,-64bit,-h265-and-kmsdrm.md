@@ -14,7 +14,7 @@ The previous (rpi01 version) hardware decode and display is using mmal/ilclient 
 Dependencies, tested versions:
 - c/c++ compiler with c++17, cmake
 - Mesa 21.3.0 as minimum.   (the kmsdrm display is dependent on recent Mesa)  
-- Recent ffmpeg      (the one included in RpiOS Bullseye is ok)  
+- Recent FFmpeg      (the one included in RpiOS Bullseye is ok)  
 - SDL2 2.0.17     (2.0.18 is a safer minimum)  
 - libevdev, libudev  
 
