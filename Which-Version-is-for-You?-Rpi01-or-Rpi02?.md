@@ -3,16 +3,16 @@ This is to try and make the choice easy and straight forward for you if it's the
   
 In the simplest possible terms:  
 
-## Use RPI01 if:
-- You absolutely need the lowest possible input latency.  (I think rpi02 is ~12-16ms higher)  
-- You want to access more than one Playstation at a time in the launcher GUI.  
+## Use RPI01 if you:
+- absolutely need the lowest possible input latency.  (I think rpi02 is ~12-16ms higher)  
+- want to access more than one Playstation at a time in the launcher GUI.  
   
 Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi
 
 
-## Use RPI02 if:
-- Need gamepad navigable gui for say Retropie.  
-- Want to run on a 64bit OS.  
-- Want to avoid the legacy rpi display stack.  
+## Use RPI02 if you:
+- need gamepad navigable gui for say Retropie.  
+- want to run on a 64bit OS.  
+- want to avoid the legacy rpi display stack.  
   
 Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/rpi02---branch-for-Bullseye,-64bit,-h265-and-kmsdrm
