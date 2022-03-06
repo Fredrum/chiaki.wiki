@@ -11,8 +11,8 @@ Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the
 
 
 ## Use RPI02 if you:
+- want to avoid the legacy rpi display stack.  
 - need gamepad navigable gui for say Retropie.  
 - want to run on a 64bit OS.  
-- want to avoid the legacy rpi display stack.  
   
 Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/rpi02---branch-for-Bullseye,-64bit,-h265-and-kmsdrm
