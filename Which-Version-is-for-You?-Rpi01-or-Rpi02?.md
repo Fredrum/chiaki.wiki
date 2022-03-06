@@ -5,7 +5,7 @@ In the simplest possible terms:
 
 ## Use RPI01 if you:
 - absolutely need the lowest possible input latency.  (I think rpi02 is ~12-16ms higher)  
-- want to access more than one Playstation at a time in the launcher GUI.  
+- want to access more than one Playstation in the launcher GUI.  
   
 Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi
 
