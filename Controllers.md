@@ -26,10 +26,9 @@ Works like a charm"
 - 'Add Device'
 - Long Press the PS+Share buttons and a rapid double flash blinking of the main LED should start. 'Wireless Controller' should soon(ish) show up in the list.
 - Select it and press the 'Pair' button.
-- Hold down (PS)+Share and there might be some blinking and a message saying pairing successful.
+- It should say pairing successful.
 - In the BT menu (top right) go for the 'Wireless Controller -> Connect' menu item.
-- Press and hold the (PS) button for a bit.
-- Ignore the error message and go back and check the menu. It should say 'Connected' with a green dot.
+- Ignore any error message and go back and check the menu. It should say 'Connected' with a green dot.
 If not just try the Wireless Controller -> Connect, again!
 
 If you keep Bluetooth On on your Pi I believe that the controller should auto connect next time. You might just have to start up the controller with the (PS) button.
