@@ -36,19 +36,20 @@ sudo apt install libsdl2-ttf-dev libsdl2-image-dev
 sudo apt install libavutil-dev libavcodec-dev  libavformat-dev libswscale-dev  
 sudo apt install libdrm-dev libgbm-dev  
 
-2. Download Chiaki rpi02 git branch  
+### 2. Download Chiaki rpi02 git branch  
   
 `git clone --recursive --single-branch --branch rpi02 https://github.com/Fredrum/chiaki.git chiaki-rpi`
 
-3. Run my install scripts for SDL & Mesa 
+### 3. Run my install scripts for SDL & Mesa 
   
 `cd chiaki-rpi`  
 `./install_sdl.sh`  
 
 Mesa is a longer build. There's some interactive prompts you'll have to say yes to in the beginning bit. After that you can go for a coffee.  
+  
 `install_mesa.sh`  
 
-4. Build Chiaki  
+### 4. Build Chiaki  
 
 `mkdir build`  
 `cd build`  
