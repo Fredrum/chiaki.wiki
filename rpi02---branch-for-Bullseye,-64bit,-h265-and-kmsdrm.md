@@ -25,7 +25,7 @@ Main system Dependencies, tested versions:
 Unfortunately at the time of writing RPiOS's version of Mesa and SDL are too old for rpi02.  
 Iv'e heard there's a plan to backport parts of Mesa but that work is not yet finished. Instead if you want to run this I have added custom install scripts for both SDL and Mesa on RPiOS(32bit,64bit) to make it a bit easier.  
   
-1. Install some Chiaki dependencies  
+# 1. Install some Chiaki dependencies  
   
 sudo apt install cmake  
 sudo apt install python3-protobuf protobuf-compiler  
