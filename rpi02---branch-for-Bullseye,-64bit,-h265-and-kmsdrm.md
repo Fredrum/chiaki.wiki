@@ -47,7 +47,7 @@ sudo apt install libdrm-dev libgbm-dev
 
 Mesa is a longer build. There's some interactive prompts you'll have to say yes to in the beginning bit. After that you can go for a coffee.  
   
-`install_mesa.sh`  
+`./install_mesa.sh`  
 
 ### 4. Build Chiaki  
 
