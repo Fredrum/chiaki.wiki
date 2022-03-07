@@ -55,6 +55,13 @@ Mesa is a longer build. There's some interactive prompts you'll have to say yes 
 `cd build`  
 `cmake ..`  
 `make -j3`  
+  
+### 5. Run and configure Chiaki  
+Run the executable  
+`rpi/chiaki-rpi`  
+
+Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the Raspberry to find and communicate with your PS4/PS5.  
+
 
 ***
 
