@@ -22,7 +22,7 @@ Main system Dependencies, tested versions:
   
 
 ## Install Instructions  
-**Tested on RPiOS Bullseye 32bit & 64bit**  
+**Tested on RPiOS Bullseye 32bit & 64bit, Rpi4b & Zero2W**  
 Unfortunately at the time of writing the RPiOS's versions of Mesa and SDL are too old for rpi02.  
 Iv'e heard there's a plan to backport parts of Mesa but that work is not yet finished. Instead if you want to run this I have added custom install scripts for both SDL and Mesa on RPiOS(32bit,64bit) to make it a bit easier.  
   
