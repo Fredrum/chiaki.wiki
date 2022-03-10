@@ -60,7 +60,7 @@ Mesa is a longer build. There's some interactive prompts you'll have to say yes 
   
 then for your system to find this new Mesa install you'll need to do the following with a text editor,  
 `sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf`  
-the add just the text "/usr/lib"   (without the double quotes)  
+then just add the text "/usr/lib"   (without the double quotes)  
 Save and exit.  
 Then run,  
 `sudo ldconfig`  
