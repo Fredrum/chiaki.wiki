@@ -7,7 +7,8 @@ In the simplest possible terms:
 - absolutely need the lowest possible input latency.  (I think rpi02 is ~12-16ms higher)  
 - want to access more than one Playstation in the launcher GUI.  
   
-Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi
+Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi  
+  
 [[ DEMO VIDEO ]](https://youtu.be/9TIIiuy_Hxk)  
 
 
@@ -17,4 +18,5 @@ Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the
 - want to run on a 64bit OS.  
   
 Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/rpi02---branch-for-Bullseye,-64bit,-h265-and-kmsdrm  
+  
 [[ DEMO VIDEO ]](https://youtu.be/qDthHmD30us)
