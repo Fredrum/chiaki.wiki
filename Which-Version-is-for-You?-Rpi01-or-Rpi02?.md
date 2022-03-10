@@ -8,6 +8,7 @@ In the simplest possible terms:
 - want to access more than one Playstation in the launcher GUI.  
   
 Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi
+[[ DEMO VIDEO ]](https://youtu.be/9TIIiuy_Hxk)  
 
 
 ## Use RPI02 if you:
@@ -15,4 +16,5 @@ Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the
 - need gamepad navigable gui for say Retropie.  
 - want to run on a 64bit OS.  
   
-Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/rpi02---branch-for-Bullseye,-64bit,-h265-and-kmsdrm
+Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/rpi02---branch-for-Bullseye,-64bit,-h265-and-kmsdrm  
+[[ DEMO VIDEO ]](https://youtu.be/qDthHmD30us)
