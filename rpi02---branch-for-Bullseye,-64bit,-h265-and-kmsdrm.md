@@ -8,7 +8,7 @@ The point of doing this new version is to pick up the latest RPi and other updat
 * Gamepad navigable GUI with some basic settings.  
 * Displays on the tty/cli screen using kmsdrm.  (Ie without X11)  
 * OpenGL display on the Desktop.  
-* Can build on Arm 32bit and 64bit ,RPiOS and Ubuntu.(ubuntu not yet tested)  
+* Can build on Rpi 32bit and 64bit ,RPiOS and Ubuntu.(ubuntu not yet tested)  
 * Does not use the legacy RPiOS decode and display stack/libraries.
 * (Still works with both PS4 & PS5 same as before)  
 
