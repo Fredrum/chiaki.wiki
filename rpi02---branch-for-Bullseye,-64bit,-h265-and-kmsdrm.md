@@ -20,7 +20,7 @@ It works on the Desktop too but doesn't run as smoothly there.
 Main system Dependencies, tested versions:
 - **Mesa 21.1.0** as minimum.   (the DRMPRIME video path is dependent on recent Mesa)  
 - Recent FFmpeg      (the one included in RpiOS **Bullseye** is ok)  
-- **SDL2 2.0.17**     (2.0.18 is a safer minimum)  
+- **SDL 2.0.17**     (2.0.18 is a safer minimum)  
   
 
 ## Install Instructions  
