@@ -13,7 +13,7 @@ Go here for instructions:  https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the
 
 
 ## Use RPI02 if you:
-- want to avoid the legacy rpi display stack.  
+- want to avoid the legacy rpi decode and display stack.  
 - need gamepad navigable gui for say Retropie.  
 - want to run on a 64bit OS.  
   
