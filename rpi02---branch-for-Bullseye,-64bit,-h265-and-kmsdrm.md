@@ -48,9 +48,23 @@ sudo apt install libdrm-dev libgbm-dev
 `cd chiaki-rpi`  
 `./install_sdl.sh`  
 
+To check what version of Mesa you are currently configured with you could install 'glxinfo',  
+`sudo apt install mesa-utils`  
+then run  
+`glxinfo -B`
+If your reported version is lower than 21.1.0 then you'll need to upgrade.  
+  
 Mesa is a longer build. There's some interactive prompts you'll have to say yes to in the beginning bit. After that you can go for a coffee.  
   
 `./install_mesa.sh`  
+  
+then for your system to find this new Mesa install you'll need to do the following with a text editor,  
+`sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf`  
+the add just the text "/usr/lib"  
+Save and exit.  
+Then run,  
+`sudo ldconfig`  
+
 
 ### 4. Build Chiaki  
 
