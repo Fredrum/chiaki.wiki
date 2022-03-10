@@ -1,5 +1,7 @@
 ### NEW VERSION of Chiaki for the Raspberry Pi - RPI02  
   
+[[ YOUTUBE VIDEO DEMO ]](https://youtu.be/qDthHmD30us)
+  
 The point of doing this new version is to pick up the latest RPi and other updates for Mesa, FFmpeg and SDL2 to enable the following improvements over the previous rpi01 version of Chiaki for the RPi:  
 
 * Works with both h264 and h265 codecs. (HDR with h265 will not work until someone figures that one out)  
