@@ -80,7 +80,6 @@ Run the executable
 Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the Raspberry to find and communicate with your PS4/PS5.  
 
 
-***
 ## NOTES:  
 - Press 'R3 + Circle' to exit back to gui while in Play session.  
 - F11 toggles Fullscreen on the desktop.
