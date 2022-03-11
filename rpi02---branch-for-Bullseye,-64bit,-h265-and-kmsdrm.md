@@ -84,7 +84,7 @@ Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the
 - Press 'R3 + Circle' to exit back to gui while in Play session.  
 - F11 toggles Fullscreen on the desktop.
 - I tried using Bluetooth Audio on the Zero2W but it never worked. Not sure why yet maybe cpu is getting choked.  
-- You can re-use your ~/.config/Chiaki/chiaki_rpi.conf file. I save mine and just copy it back on new SD cards.  
+- You can re-use your ~/.config/Chiaki/chiaki_rpi.conf file to avoid re-registering. I save mine and just copy it back on new SD cards.  
 ***
 
 Missing/ToDo's on this new version:    
