@@ -65,7 +65,7 @@ to
 `dtoverlay=vc4-fkms-v3d`  
 
 You'll now need to reboot. Then continue.  
-I'm working on a new new Raspberry Pi version of Chiaki that will not need these fixes.  
+I actually now have a new Raspberry Pi version of Chiaki that will not need these fixes.  
 https://github.com/Fredrum/chiaki/wiki/rpi02---branch-for-Bullseye,-64bit,-h265-and-kmsdrm
 ***
 
