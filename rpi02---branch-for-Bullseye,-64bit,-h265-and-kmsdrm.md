@@ -88,7 +88,8 @@ Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the
 - You can re-use your ~/.config/Chiaki/Chiaki_rpi.conf file to avoid re-registering. I save mine and just copy it back on new SD cards.  
 ***
 
-Missing/ToDo's on this new version:    
+Missing/ToDo's on this new version: 
+- Remote play over the internet.     
 - Add Rumble back.  
 - Add back imu Motion Input from PS controllers.  
 - Per architecture build specifics.  
