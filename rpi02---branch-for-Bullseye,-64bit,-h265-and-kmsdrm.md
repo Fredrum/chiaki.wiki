@@ -97,5 +97,5 @@ Missing/ToDo's on this new version:
   
 ## Acknowledgments  
 The core library of this software that does all the Playstation connections and communication was created by Florian Märkl aka 'thestr4ng3r'. His original version of Chiaki is hosted here,  https://git.sr.ht/~thestr4ng3r/chiaki.  
-Many thanks to Raspi forum member 6by9 for the continous help in understanding Raspberry video and display techniques.  
+Many thanks to Raspi forum member 6by9 for his continous help in understanding Raspberry video and display techniques.  
 Likewise github user jc-kynesim showed me how to use his new Rpi additions to ffmpeg/avcodec and drm rendering which this version relies on.  
