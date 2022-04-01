@@ -81,7 +81,7 @@ Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the
 
 
 ## NOTES:  
-- You might have to experiment with your GPU memory split and CMA memory assignment. I haven't had time to work that out yet.  
+- You might have to experiment with your GPU memory split and CMA memory assignment. Mainly the CMA. I haven't had time to work that out yet.  
 - Press 'R3 + Circle' to exit back to gui while in Play session.  
 - F11 toggles Fullscreen on the desktop.
 - I tried using Bluetooth Audio on the Zero2W but it never worked. Not sure why yet maybe the cpu is getting choked.  
