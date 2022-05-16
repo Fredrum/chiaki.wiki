@@ -22,7 +22,7 @@ Maybe using something like https://www.whatismyip.com/
 Write it somewhere so you can retrieve it from your 'external' site.  
   
 When you now start Chiaki at the external site you should get one or more remote names in the new gui widgets, matching whatever you used for 'your_new_name'.  
-Enter the IP address for the remote location. (this gets saved for future sessions)  
+**Enter the IP address** for the remote location. (this gets saved for future sessions)  
 Click 'Find Remote' then click the console icon to wakeup/play. The remote has its own settings.  
   
 Another cool thing with this is that it seems you can play co-op with one player at each site!
