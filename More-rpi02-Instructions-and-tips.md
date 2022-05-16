@@ -1,7 +1,25 @@
-## Set CMA memory split  
-According to the Rpi engineer team you should not need to alter the GPU memory split from now on when using Bullseye. Apparently that's only for the legacy graphicas+display stack. But if you're planning on using h265/hevc decode with a PS5 you might need to increase your CMA memory allocation. So if you see some hevc decode errors you might try editing your `/boot/config.txt` from,  
+## Set CMA Memory Split  
+According to the Rpi engineer team you should not need to alter the GPU memory split from now on when using Bullseye. Apparently that's only for the legacy graphics+display stack. But if you're planning on using h265/hevc decode with a PS5 you might need to increase your _**CMA memory**_ allocation. So if you see some hevc decode errors you might try editing your `/boot/config.txt` from,  
   
 `dtoverlay=vc4-kms-v3d`  
 to  
 `dtoverlay=vc4-kms-v3d,cma-256`  
+  
+## Remote Internet Play  
+There's now added support for connecting to Playstation hosts over the internet. Please read and follow these instructions to make it work.  
+  
+You need to **Port Forward** the following ports for the site that has the actual Playstation console,  
+`9295-9297, 987`  
+For now you should enable both TCP and UDP for all or once its working you can experiment to remove TCP from some. My guess is only 9295 and 987 need TCP. I will update here once I tested more. This is done somewhere in your Routers dashboard and is a bit different for different routers so you'll have to look around to find it.  
+Forward the above ports to the local IP address of your actual playstation. You can find that in the PS settings.  
+  
+Copy your /home/pi/.config/Chiaki/Chiaki_rpi.conf to the same folder on the Remote site.  
+But rename the file `your_new_name.remote`  
+  
+Find the external IP address of the location that has the PS console.  
+Maybe using something like https://www.whatismyip.com/  
+Write it somewhere so you can retrieve it from your 'external' site.  
+  
+When you now start Chiaki at the external site you should get one or more remote names in the new gui widgets, matching whatever you used for 'your_new_name'. Click find remote then play. The remote also has its own settings.  
+
 
