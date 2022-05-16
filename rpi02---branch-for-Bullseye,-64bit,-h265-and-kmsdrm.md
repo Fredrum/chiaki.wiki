@@ -38,16 +38,19 @@ sudo apt install libudev-dev libevdev-dev
 sudo apt install libsdl2-ttf-dev libsdl2-image-dev  
 sudo apt install libavutil-dev libavcodec-dev  libavformat-dev libswscale-dev  
 sudo apt install libdrm-dev libgbm-dev  
+  
+  
 
-### 2. Download Chiaki rpi02 git branch  
+### 2.  If you have an Rpi4b, enable the h265 decoder  
+By adding the following line to your _/boot/config.txt_  
+`dtoverlay=rpivid-v4l2`  
+  
+  
+### 3. Download Chiaki rpi02 git branch  
   
 `git clone --recursive --single-branch --branch rpi02 https://github.com/Fredrum/chiaki.git chiaki-rpi`
   
-### 3.  If you have an Rpi4b, enable the h265 decoder  
-By adding the following line to your _/boot/config.txt_  
-`dtoverlay=rpivid-v4l2`  
-
-
+  
 ### 4. Run my install scripts for SDL & Mesa 
   
 `cd chiaki-rpi`  
