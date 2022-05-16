@@ -13,10 +13,10 @@ You need to **Port Forward** the following ports for the site that has the actua
 For now you should enable both TCP and UDP for all or once its working you can experiment to remove TCP from some. My guess is only 9295 and 987 need TCP. I will update here once I tested more. This is done somewhere in your Routers dashboard and is a bit different for different routers so you'll have to look around to find it.  
 Forward the above ports to the local IP address of your actual playstation. You can find that in the PS settings.  
   
-Copy your /home/pi/.config/Chiaki/Chiaki_rpi.conf to the same folder on the Remote site.  
+**Copy your /home/pi/.config/Chiaki/Chiaki_rpi.conf** to the same folder on the Remote site.  
 But rename the file `your_new_name.remote`  
   
-Find the external IP address of the location that has the PS console.  
+**Find the external IP address** of the location that has the PS console.  
 Maybe using something like https://www.whatismyip.com/  
 Write it somewhere so you can retrieve it from your 'external' site.  
   
