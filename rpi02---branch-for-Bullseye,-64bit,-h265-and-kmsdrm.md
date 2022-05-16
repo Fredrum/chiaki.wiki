@@ -42,8 +42,13 @@ sudo apt install libdrm-dev libgbm-dev
 ### 2. Download Chiaki rpi02 git branch  
   
 `git clone --recursive --single-branch --branch rpi02 https://github.com/Fredrum/chiaki.git chiaki-rpi`
+  
+### 3.  If you have an Rpi4b, enable the h265 decoder  
+By adding the following line to your _/boot/config.txt_  
+`dtoverlay=rpivid-v4l2`  
 
-### 3. Run my install scripts for SDL & Mesa 
+
+### 4. Run my install scripts for SDL & Mesa 
   
 `cd chiaki-rpi`  
 `./install_sdl.sh`  
@@ -66,14 +71,14 @@ Then run,
 `sudo ldconfig`  
 
 
-### 4. Build Chiaki  
+### 5. Build Chiaki  
 
 `mkdir build`  
 `cd build`  
 `cmake ..`  
 `make -j3`  
   
-### 5. Run and configure Chiaki  
+### 6. Run and configure Chiaki  
 Run the executable  
 `rpi/chiaki-rpi`  
 
