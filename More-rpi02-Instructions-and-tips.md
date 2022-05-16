@@ -15,6 +15,7 @@ For now you should enable both TCP and UDP for all or once its working you can e
   
 **Copy your /home/pi/.config/Chiaki/Chiaki_rpi.conf** to the same folder on the Remote site.  
 But rename the file `your_new_name.remote`  
+You can have several of these to allow connections to more remotes.  
   
 **Find the external IP address** of the location that has the PS console.  
 Maybe using something like https://www.whatismyip.com/  
