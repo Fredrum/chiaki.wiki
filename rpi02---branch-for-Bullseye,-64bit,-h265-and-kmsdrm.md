@@ -14,6 +14,8 @@ The point of doing this new version is to pick up the latest RPi and other updat
 
 The previous, rpi01 version, hardware decode and display is using mmal/ilclient which is an old API that doesn't fully work on 64bit OS's and also is not maintained and therefore never will. The Raspberry team has instead been improving and promoting the v4l2m2m hardware decoders. Additionally support for kmsdrm rendering, ie straight to screen rendering when not under X11, has been established as a new standard and support for that has improved.  
   
+  
+![          ](https://github.com/Fredrum/chiaki/blob/dev_rpi02/rpi/assets/chiaki_grab01.jpg)
 ### This RPI02 branch version is primarily meant to be run from the tty/cli.   
 It works on the Desktop too but doesn't run as smoothly there. (Fullscreen better than windowed)  
     
@@ -107,6 +109,3 @@ Missing/ToDo's on this new version:
 The core library of this software that does all the Playstation connections and communication was created by **Florian Märkl** aka 'thestr4ng3r'. His original version of Chiaki is hosted here,  https://git.sr.ht/~thestr4ng3r/chiaki.  
 Many thanks to Raspi forum member **6by9** for his continous help in explaining Raspberry video and display techniques.  
 Likewise github user **jc-kynesim** showed me how to use his new Rpi specific additions to ffmpeg/avcodec and drm rendering which this version relies on. Thank you! 
-  
-  
-![](https://github.com/Fredrum/chiaki/blob/dev_rpi02/rpi/assets/chiaki_grab01.jpg)
