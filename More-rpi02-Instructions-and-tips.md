@@ -12,7 +12,6 @@ You need to **Port Forward** the following ports for the site that has the actua
 `9295, 9296, 9297`  
 and one/both of  
 `987`  for PS4  
-or  
 `9302` for PS5 (not tested)  
   
 This is done somewhere in your Router's dashboard and is a bit different for different routers so you'll have to look around to find it.  
