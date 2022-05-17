@@ -17,7 +17,7 @@ The previous, rpi01 version, hardware decode and display is using mmal/ilclient 
   
 ![          ](https://github.com/Fredrum/chiaki/blob/dev_rpi02/rpi/assets/chiaki_grab01.jpg)
 ### This RPI02 branch version is primarily meant to be run from the tty/cli.   
-It works on the Desktop too but doesn't run as smoothly there. (Fullscreen better than windowed)  
+It works on the Desktop too but doesn't run as smoothly there.   
     
 Main system Dependencies, tested versions:
 - **Mesa 21.1.0** as minimum.   (the DRMPRIME video path is dependent on recent Mesa)  
