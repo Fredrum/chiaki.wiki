@@ -109,4 +109,4 @@ Many thanks to Raspi forum member **6by9** for his continous help in explaining 
 Likewise github user **jc-kynesim** showed me how to use his new Rpi specific additions to ffmpeg/avcodec and drm rendering which this version relies on. Thank you! 
   
   
-      ![](https://github.com/Fredrum/chiaki/blob/dev_rpi02/rpi/assets/chiaki_grab01.jpg)
+![](https://github.com/Fredrum/chiaki/blob/dev_rpi02/rpi/assets/chiaki_grab01.jpg)
