@@ -9,7 +9,12 @@ to
 There's now added support for connecting to Playstation hosts over the internet. Please read and follow these instructions to make it work.  
   
 You need to **Port Forward** the following ports for the site that has the actual Playstation console,  
-`9295, 9296, 9297, 987`  
+`9295, 9296, 9297`  
+and one/both of  
+`987`  for PS4  
+or  
+`9302` for PS5 (not tested)  
+  
 This is done somewhere in your Router's dashboard and is a bit different for different routers so you'll have to look around to find it.  
 For now you should enable both TCP and UDP for all or once its working you can experiment to remove TCP from some. My guess is only 9295 and 987 need TCP. I will update here once Iv'e tested more.  
 **Forward the above ports to the local IP address of your actual playstation**. You can find that in the PS settings.  
