@@ -89,8 +89,9 @@ Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the
 
 
 ## NOTES:  
-- You might have to experiment with your GPU memory split and CMA memory assignment. Mainly the CMA. I haven't had time to work that out yet.  
+- You might have to [experiment with your CMA memory assignment.](https://github.com/Fredrum/chiaki/wiki/More-rpi02-Instructions-and-tips#set-cma-memory-split)  
 - Press 'R3 + Circle' to exit back to gui while in Play session.  
+- More info about internet remote sessions [and other things here.](https://github.com/Fredrum/chiaki/wiki/More-rpi02-Instructions-and-tips)  
 - F11 toggles Fullscreen on the desktop.
 - I tried using Bluetooth Audio on the Zero2W but it never worked. Not sure why yet maybe the cpu is getting choked.  
 - You can re-use your ~/.config/Chiaki/Chiaki_rpi.conf file to avoid re-registering. I save mine and just copy it back on new SD cards.  
