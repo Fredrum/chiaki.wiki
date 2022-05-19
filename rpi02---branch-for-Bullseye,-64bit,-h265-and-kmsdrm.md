@@ -20,7 +20,7 @@ The previous, rpi01 version, hardware decode and display is using mmal/ilclient 
 It works on the Desktop too but doesn't run as smoothly there.   
     
 Main system Dependencies, tested versions:
-- **Mesa 21.1.0** as minimum.   (the DRMPRIME video path is dependent on recent Mesa)  
+- **Mesa 21.1.0** as minimum. **OR** the new RaspberryOS included backport version.   (the DRMPRIME video path is dependent on recent Mesa)  
 - Special FFmpeg/AVCodec      (the one included in **RpiOS Bullseye** is ok)  
 - **SDL 2.0.17**     (2.0.18 is a safer minimum)  
   
@@ -53,27 +53,10 @@ By adding the following line to your _/boot/config.txt_
 `git clone --recursive --single-branch --branch rpi02 https://github.com/Fredrum/chiaki.git chiaki-rpi`
   
   
-### 4. Run my install scripts for SDL & Mesa 
+### 4. Run my install script for SDL
   
 `cd chiaki-rpi`  
 `./install_sdl.sh`  
-
-To check what version of Mesa you are currently configured with you could install 'glxinfo',  
-`sudo apt install mesa-utils`  
-then run  
-`glxinfo -B`
-If your reported version is lower than 21.1.0 then you'll need to upgrade.  
-  
-Mesa is a longer build. There's some interactive prompts you'll have to say yes to in the beginning bit. After that you can go for a coffee.  
-  
-`./install_mesa.sh`  
-  
-then for your system to find this new Mesa install you'll need to do the following with a text editor,  
-`sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf`  
-then just add the text "/usr/lib"   (without the double quotes)  
-Save and exit.  
-Then run,  
-`sudo ldconfig`  
 
 
 ### 5. Build Chiaki  
