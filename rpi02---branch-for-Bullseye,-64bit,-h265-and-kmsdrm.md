@@ -20,7 +20,8 @@ The previous, rpi01 version, hardware decode and display is using mmal/ilclient 
 It works on the Desktop too but doesn't run as smoothly there.   
     
 Main system Dependencies, tested versions:
-- **Mesa 21.1.0** as minimum. **OR** the new RaspberryOS included backport version.   (the DRMPRIME video path is dependent on recent Mesa)  
+- **Mesa 21.1.0** as minimum. **OR** the new RaspberryOS included backport version.   
+(the DRMPRIME video path is dependent on recent Mesa)  
 - Special FFmpeg/AVCodec      (the one included in **RpiOS Bullseye** is ok)  
 - **SDL 2.0.17**     (2.0.18 is a safer minimum)  
   
