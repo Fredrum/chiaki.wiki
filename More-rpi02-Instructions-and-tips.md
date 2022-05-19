@@ -7,6 +7,9 @@ to
   
 ## Remote Internet Play  
 There's now added support for connecting to Playstation hosts over the internet. Please read and follow these instructions to make it work.  
+**In broad strokes this is what you'll need to do,**  
+- Set up Chiaki on a Raspberry Pi in a location where you also have a Playstation locally on the same LAN using the regualar instructions.  
+- Use the same Raspberry or a different one somewhere else together with the Remote setup descriptions below.  
   
 You need to **Port Forward** the following ports for the site that has the actual Playstation console,  
 `9295, 9296, 9297`  
@@ -33,3 +36,7 @@ Click 'Find Remote' then click the console icon to wakeup/play. The remote has i
 Another cool thing with this is that it seems you can play co-op with one player at each site!
 
 
+## Screen Grabs for Background  
+Use 'R3 + Square' when in a game session to save out a screengrab. Once you re-start Chiaki that screengrab will show up behind all the Gui widgets.  
+To revert to default plain bg just remove the file  _/home/pi/.config/Chiaki/screengrab.jpg_  
+Or you could even copy your own jpg in there with the same name and it should show up too.  
