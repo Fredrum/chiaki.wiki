@@ -46,7 +46,7 @@ Or you could even copy your own jpg in there with the same name and it should sh
   
 ### Ubuntu  
 I have tested the following instructions on **Raspberry Ubuntu 22.04**, which includes Wayland.  
-You should read through the following instructions before using the main instructions!  
+You should read through the following before using the main instructions!  
   
 **SKIP**:  
 `sudo apt install libavutil-dev libavcodec-dev libavformat-dev libswscale-dev`  
