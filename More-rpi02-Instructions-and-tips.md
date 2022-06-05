@@ -81,13 +81,13 @@ reboot now?
 
 Run Chiaki as described in main text.  
 **To run in the tty** you must trick it to ignore Wayland by doing,  
-`WAYLAND_DISPLAY= rpi/chiaki-rpi` if you want to force SDL to use Wayland instead of XWayland.  
+`WAYLAND_DISPLAY= rpi/chiaki-rpi`   
 Basically set the WAYLAND_DISPLAY to nothing, then pass your command to start chiaki.  
   
 As you might know Ubuntu uses the new window compositor Wayland by default and it adds some confusion and quirks.  
 I have found three ways to work with this.
 - When you run normally on the desktop SDL will default to use X11 nonetheless (XWayland?) and this works fine. In fact fullscreen (F11) runs well and much smoother than on Raspberry OS.  
--  You can try running like this:  `SDL_VIDEODRIVER=wayland rpi/chiaki-rpi`  
+-  You can try running like this:  `SDL_VIDEODRIVER=wayland rpi/chiaki-rpi` if you want to force SDL to use Wayland instead of XWayland.  
 - You can completely disable wayland by editing  _/etc/gdm3/custom.conf_  and un-commenting  `#WaylandEnable=false`
 
 
