@@ -90,7 +90,6 @@ I have found three ways to work with this.
 -  You can try running like this:  `SDL_VIDEODRIVER=wayland rpi/chiaki-rpi`  
 - You can completely disable wayland by editing  _/etc/gdm3/custom.conf_  and un-commenting  `#WaylandEnable=false`
 
-***
 
   
 ### Debian  
