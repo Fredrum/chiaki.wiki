@@ -81,7 +81,7 @@ reboot now?
 
 Run Chiaki as described in main text.  
 **To run in the tty** you must trick it to ignore Wayland by doing,  
-`WAYLAND_DISPLAY= rpi/chiaki-rpi`  
+`WAYLAND_DISPLAY= rpi/chiaki-rpi` if you want to force SDL to use Wayland instead of XWayland.  
 Basically set the WAYLAND_DISPLAY to nothing, then pass your command to start chiaki.  
   
 As you might know Ubuntu uses the new window compositor Wayland by default and it adds some confusion and quirks.  
