@@ -89,11 +89,14 @@ I have found three ways to work with this.
 - When you run normally on the desktop SDL will default to use X11 nonetheless (XWayland?) and this works fine. In fact fullscreen (F11) runs well and much smoother than on Raspberry OS.  
 -  You can try running like this:  `SDL_VIDEODRIVER=wayland rpi/chiaki-rpi`  
 - You can completely disable wayland by editing  _/etc/gdm3/custom.conf_  and un-commenting  `#WaylandEnable=false`
+
+***
+
   
 ### Debian  
 Has been confirmed to work with Debian Bullseye. [ See here.](https://github.com/Fredrum/chiaki/issues/27#issuecomment-1129675726) 
   
-I believe you might only need to run,
+I believe you might only need to run,  
 `./install_ffmpeg.sh`
 
 
