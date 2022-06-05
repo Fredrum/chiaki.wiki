@@ -93,7 +93,7 @@ I have found three ways to work with this.
 
   
 ### Debian  
-Has been confirmed to work with Debian Bullseye. [ See here.](https://github.com/Fredrum/chiaki/issues/27#issuecomment-1129675726) 
+Has been confirmed to work with **Debian Bullseye**. [ See here.](https://github.com/Fredrum/chiaki/issues/27#issuecomment-1129675726) 
   
 I believe you might only need to run,  
 `./install_ffmpeg.sh`
