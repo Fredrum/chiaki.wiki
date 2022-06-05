@@ -40,3 +40,61 @@ Another cool thing with this is that it seems you can play co-op with one player
 Use 'R3 + Square' when in a game session to save out a screengrab. Once you re-start Chiaki that screengrab will show up behind all the Gui widgets.  
 To revert to default plain bg just remove the file  _/home/pi/.config/Chiaki/screengrab.jpg_  
 Or you could even copy your own jpg in there with the same name and it should show up too.  
+  
+  
+## Ubuntu and other Distros  
+  
+### Ubuntu  
+I have tested the following instructions on **Raspberry Ubuntu 22.04**, which includes Wayland.  
+You should read through the following instructions before using the main instructions!  
+  
+**SKIP**:  
+`sudo apt install libavutil-dev libavcodec-dev libavformat-dev libswscale-dev`  
+(we will compile our own set)  
+
+**Do**:  
+`sudo apt install git`  
+  
+  
+`sudo nano /boot/firmware/config.txt `  
+add  
+`dtoverlay=rpivid-v4l2`  
+(needs reboot before running chiaki)  
+  
+  
+**SKIP**:  
+`./install_sdl.sh`  
+(Ubuntu already ships with SDL2.0.20)  
+  
+**Do**:  
+`./install_ffmpeg.sh`  
+(takes ~20min on RPi4b)  
+  
+To make Ubuntu find the new avcodec libs:  
+`sudo nano /etc/ld.so.conf`  
+add
+`/usr/local/lib`  
+then run  
+`sudo ldconfig`  
+
+reboot now?  
+
+Run Chiaki as described in main text.  
+**To run in the tty** you must trick it to ignore Wayland by doing,  
+`WAYLAND_DISPLAY= rpi/chiaki-rpi`  
+Basically set the WAYLAND_DISPLAY to nothing, then pass your command to start chiaki.  
+  
+As you might know Ubuntu uses the new window compositor Wayland by default and it adds some confusion and quirks.  
+I have found three ways to work with this.
+- When you run normally on the desktop SDL will default to use X11 nonetheless (XWayland?) and this works fine. In fact fullscreen (F11) runs well and much smoother than on Raspberry OS.  
+-  You can try running like this:  `SDL_VIDEODRIVER=wayland rpi/chiaki-rpi`  
+- You can completely disable wayland by editing  _/etc/gdm3/custom.conf_  and un-commenting  `#WaylandEnable=false`
+  
+### Debian  
+Has been confirmed to work with Debian Bullseye. [ See here.](https://github.com/Fredrum/chiaki/issues/27#issuecomment-1129675726) 
+  
+I believe you might only need to run,
+`./install_ffmpeg.sh`
+
+
+
