@@ -64,7 +64,7 @@ add
   
 **SKIP**:  
 `./install_sdl.sh`  
-(Ubuntu already ships with SDL2.0.20)  
+(This Ubuntu already ships with SDL2.0.20)  
   
 **Do**:  
 `./install_ffmpeg.sh`  
