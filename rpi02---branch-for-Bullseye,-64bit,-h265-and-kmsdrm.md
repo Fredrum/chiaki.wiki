@@ -29,7 +29,7 @@ Main system Dependencies, tested versions:
 ## Install Instructions  
 **Tested on RPiOS Bullseye 32bit & 64bit, Rpi4b & Zero2W**  
 Unfortunately at the time of writing the RPiOS's versions SDL is too old for rpi02 but I have added a custom SDL install script as an easy work around.  
-If you are trying to run on another Linux distro please [read these additional instructions.](https://github.com/Fredrum/chiaki/wiki/More-rpi02-Instructions-and-tips#ubuntu-and-other-distros) first.  
+If you are trying to run on another Linux distro please [read these additional instructions](https://github.com/Fredrum/chiaki/wiki/More-rpi02-Instructions-and-tips#ubuntu-and-other-distros) first.  
   
 ### 1. Install some Chiaki dependencies  
   
