@@ -43,6 +43,7 @@ Or you could even copy your own jpg in there with the same name and it should sh
   
   
 ## Ubuntu and other Distros  
+With all of the below you'll need to keep cross checking with the main instructions and insert/replace as appropriate!  
   
 ### Ubuntu  
 I have tested the following instructions on **Raspberry Ubuntu 22.04**, which includes Wayland.  
