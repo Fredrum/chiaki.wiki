@@ -102,6 +102,7 @@ I believe you might only need to run,
 ### RetroPie  
 I tested this on Retropie 4.8. It will only work from the tty/cli screen but that should be ok here.  
 Beware I don't know if the updated Mesa or SDL versions will somehow interfere with the emulators.  
+This is quite a long process with all the custom builds. Maybe you'd be better off waiting for the future Bullseye RetroPie version?  :)  
   
 First maybe make folder to put Chiaki in,  
 `mkdir software`  
