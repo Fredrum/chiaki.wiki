@@ -114,7 +114,7 @@ First maybe make folder to put Chiaki in,
 Do:  
 `sudo apt-get install python3-pip`  
 `sudo pip3 install Mako`  
-`Install Mesa`  
+**Install Mesa**  
 `sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf`  
 `sudo ldconfig`  
   
