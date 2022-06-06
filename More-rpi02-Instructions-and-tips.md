@@ -97,6 +97,34 @@ Has been confirmed to work with **Debian Bullseye**. [ See here.](https://github
   
 I believe you might only need to run,  
 `./install_ffmpeg.sh`
+  
+  
+### RetroPie  
+I tested this on Retropie 4.8. It will only work from the tty/cli screen but that should be ok here.  
+Beware I don't know if the updated Mesa or SDL versions will somehow interfere with the emulators.  
+  
+First maybe make folder to put Chiaki in,  
+`mkdir software`  
+`cd software`  
+  
+**SKIP**  
+`sudo apt install libavutil-dev libavcodec-dev libavformat-dev libswscale-dev`  
+  
+`sudo apt-get install python3-pip`  
+`sudo pip3 install Mako`  
+`Install Mesa`  
+`sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf`  
+`sudo ldconfig`  
+  
+**Install SDL**  
+`./install_sdl.sh`  
+  
+**Install ffmpeg**  
+`./install_ffmpeg.sh`  
+`sudo nano /etc/ld.so.conf`  
+`add /usr/local/lib`  
+`sudo ldconfig`  
+ 
 
 
 
