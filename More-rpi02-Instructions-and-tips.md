@@ -118,6 +118,7 @@ First maybe make a folder to put Chiaki in,
 `sudo pip3 install Mako`  
 `./install_mesa.sh`  
 `sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf`  
+`add /usr/lib`  
 `sudo ldconfig`  
   
 **Install SDL**  
