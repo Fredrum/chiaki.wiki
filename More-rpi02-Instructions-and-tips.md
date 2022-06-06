@@ -109,7 +109,9 @@ First maybe make folder to put Chiaki in,
   
 **SKIP**  
 `sudo apt install libavutil-dev libavcodec-dev libavformat-dev libswscale-dev`  
+(you will compile a new set)  
   
+Do:  
 `sudo apt-get install python3-pip`  
 `sudo pip3 install Mako`  
 `Install Mesa`  
