@@ -118,7 +118,7 @@ First maybe make a folder to put Chiaki in,
 `sudo pip3 install Mako`  
 `./install_mesa.sh`  
 `sudo nano /etc/ld.so.conf.d/000-AAA-Mesa.conf`  
-`add /usr/lib`  
+add `/usr/lib`  
 `sudo ldconfig`  
   
 **Install SDL**  
@@ -127,7 +127,7 @@ First maybe make a folder to put Chiaki in,
 **Install ffmpeg**  
 `./install_ffmpeg.sh`  
 `sudo nano /etc/ld.so.conf`  
-`add /usr/local/lib`  
+add `/usr/local/lib`  
 `sudo ldconfig`  
  
 
