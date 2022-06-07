@@ -31,7 +31,7 @@ Main system Dependencies, tested versions:
 Unfortunately at the time of writing the RPiOS's versions SDL is too old for rpi02 but I have added a custom SDL install script as an easy work around.  
 If you are trying to run on another Linux distro please [read these additional instructions](https://github.com/Fredrum/chiaki/wiki/More-rpi02-Instructions-and-tips#ubuntu-and-other-distros) first.  
   
-NOTE I'm working on a problem with the PS5 functionality right now. Maybe come back again in a few days and see if this note is gone.  
+**NOTE I'm working on a problem with the PS5 functionality right now. Maybe come back again in a few days and see if this note is gone.**  
   
 ### 1. Install some Chiaki dependencies  
   
