@@ -16,7 +16,7 @@ The previous, rpi01 version, hardware decode and display is using mmal/ilclient 
   
   
 ![          ](https://github.com/Fredrum/chiaki/blob/dev_rpi02/rpi/assets/chiaki_grab01.jpg)
-### This RPI02 branch version is primarily meant to be run from the tty/cli.   
+### This RPI02 branch version is primarily meant to be run from the tty/cli screen.   
 It works on the Desktop too but doesn't run as smoothly there.   
     
 Main system Dependencies, tested versions:
