@@ -18,6 +18,9 @@ The previous, rpi01 version, hardware decode and display is using mmal/ilclient 
 ![          ](https://github.com/Fredrum/chiaki/blob/dev_rpi02/rpi/assets/chiaki_grab01.jpg)
 ### This RPI02 branch version is primarily meant to be run from the tty/cli screen.   
 It works on the Desktop too but doesn't run as smoothly there.   
+  
+**NOTE: I'm currently having some trouble with the PS5 streaming.** I don't own one so it's tricky to figure out.
+Streaming with h264 seems to work but there might be problems with the sound?  
     
 Main system Dependencies, tested versions:
 - **Mesa 21.1.0** as minimum. **OR** the new RaspberryOS included backport version.   
