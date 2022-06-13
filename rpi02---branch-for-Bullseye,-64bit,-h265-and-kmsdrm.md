@@ -20,7 +20,7 @@ The previous, rpi01 version, hardware decode and display is using mmal/ilclient 
 It works on the Desktop too but doesn't run as smoothly there.   
   
 **NOTE: I'm currently having some trouble with the PS5 streaming.** I don't own one so it's tricky to figure out.
-Streaming with h264 seems to work but there might be problems with the sound?  
+Streaming with h264 seems to work but there might be problems with the sound? I'd love to hear from you if you are using a PS5.  
     
 Main system Dependencies, tested versions:
 - **Mesa 21.1.0** as minimum. **OR** the new RaspberryOS included backport version.   
