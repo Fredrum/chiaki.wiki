@@ -25,7 +25,7 @@ Streaming with h264 seems to work but there might be problems with the sound? I'
 Main system Dependencies, tested versions:
 - **Mesa 21.1.0** as minimum. **OR** the new RaspberryOS included backport version.   
 (the DRMPRIME video path is dependent on recent Mesa)  
-- Special FFmpeg/AVCodec      (the one included in **RpiOS Bullseye** is ok)  
+- Special Rpi FFmpeg/AVCodec      (the one included in **RpiOS Bullseye** is ok)  
 - **SDL 2.0.17**     (2.0.18 is a safer minimum)  
   
 
