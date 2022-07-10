@@ -1,7 +1,4 @@
 ### NEW VERSION of Chiaki for the Raspberry Pi - RPI02  
-
-NOTE:  THIS IS CURRENTLY BROKEN ON RASPBERRY OS :(  
-I'm trying to figure out what happened.  
   
 [[ YOUTUBE DEMO VIDEO ]](https://youtu.be/qDthHmD30us)
   
