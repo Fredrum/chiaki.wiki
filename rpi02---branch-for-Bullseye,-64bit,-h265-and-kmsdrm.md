@@ -46,6 +46,7 @@ sudo apt install libdrm-dev libgbm-dev
   
 
 ### 2.  If you have an Rpi4b, enable the h265 decoder  
+(Actually this step is now redundant if you have an up-to-date RPi OS)  
 By adding the following line to your _/boot/config.txt_  
 `dtoverlay=rpivid-v4l2`  
   
