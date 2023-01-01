@@ -15,7 +15,7 @@ You need to **Port Forward** the following ports for the site that has the actua
 `9295, 9296, 9297`  
 and one/both of  
 `987`  for PS4  
-`9302` for PS5 (not tested)  
+`9302` for PS5     
   
 This is done somewhere in your Router's dashboard and is a bit different for different routers so you'll have to look around to find it.  
 For now you should enable both TCP and UDP for all or once its working you can experiment to remove TCP from some. My guess is only 9295 and 987/9302 need TCP. I will update here once Iv'e tested more.  
