@@ -17,13 +17,13 @@ The previous, rpi01 version, hardware decode and display is using mmal/ilclient 
   
 ![          ](https://github.com/Fredrum/chiaki/blob/dev_rpi02/rpi/assets/chiaki_grab01.jpg)
 ### This RPI02 branch version is primarily meant to be run from the tty/cli screen.   
-It works on the Desktop too but doesn't run as smoothly or or with as low latency there.   
+It works on the Desktop too but doesn't run as smoothly or with as low latency there.   
       
 Main system Dependencies, tested versions:
 - **Mesa 21.1.0** as minimum. **OR** the new RaspberryOS included backport version.   
 (the DRMPRIME video path is dependent on recent Mesa)  
 - Special Rpi FFmpeg/AVCodec      (the one included in **RpiOS Bullseye** is ok)  
-- **SDL 2.0.18**   
+- **SDL 2.0.18 minimum**   
   
 
 ## Install Instructions  
