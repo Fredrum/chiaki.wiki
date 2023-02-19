@@ -78,7 +78,7 @@ Do [the setup steps](https://git.sr.ht/~thestr4ng3r/chiaki#usage) needed for the
 
 ## NOTES:   
 - Press 'R3 + Circle' to exit back to gui while in Play session.  
-- On PS5 make sure _**Wake on LAN**_ is enabled. Somewhere under System->EnergySavingSettings.  
+- On PS5 make sure _**Enable Turning On PS5 from Network**_ is enabled. Under System->Power Saving.  
 - More info about internet remote sessions [and other things here.](https://github.com/Fredrum/chiaki/wiki/More-rpi02-Instructions-and-tips)  
 - F11 toggles Fullscreen on the desktop.  
 - PS4 Pro and upwards support 1080p.  Only PS5 supports h265.  
